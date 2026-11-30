@@ -1,0 +1,1794 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "15:46 IST",
+ "stories": [
+  {
+   "id": "2b57f7b5",
+   "category": "Politics",
+   "headline": "Nvidia CEO Jensen Huang Scheduled to Face US Lawmakers Over Security and China Concerns",
+   "summary": "Nvidia CEO Jensen Huang is scheduled to appear before US lawmakers this week to answer questions regarding his past relationship with Alice Huang, an individual whom US intelligence believes is an asset recruited by Chinese intelligence services. According to reports, Huang is set to appear before the House intelligence committee in private on Tuesday, followed by public questioning before the Senate banking committee on Thursday.\n\nLawmakers have stated that the inquiries will focus on what information Jensen Huang may have shared during the alleged affair, potential influence on chip sales, and the flow of advanced US technology to overseas markets. Representative Jim Himes noted that investigators intend to examine whether Alice Huang pressured Jensen Huang regarding chip sales or corporate operations. Meanwhile, Representative Ro Khanna indicated plans to question Jensen Huang about Alice Huang's husband, Kang Wei, and allegations involving the routing of advanced chips through Singapore into China.\n\nThe scrutiny follows earlier reports surrounding the alleged relationship and corporate operations in Singapore, which previously impacted Nvidia's market value. Separately, discussions have touched upon potential policy matters, including bipartisan interest in tariffs and questions regarding investments linked to the Trump family involving firms that partner with Nvidia.",
+   "key_facts": [
+    "Nvidia CEO Jensen Huang is scheduled to appear before the House intelligence committee in private on Tuesday and the Senate banking committee in public on Thursday.",
+    "US intelligence believes Alice Huang is an asset recruited by Chinese intelligence services, a claim that China has denied.",
+    "Lawmakers plan to question Jensen Huang about information potentially shared during his alleged affair with Alice Huang and potential pressures regarding chip sales.",
+    "Representative Ro Khanna stated plans to ask about Alice Huang's husband, Kang Wei, and allegations that advanced chips supplied to Singapore were smuggled into China.",
+    "Alice Huang previously headed Megaspeed International, a Singapore-based cloud computing company that was a major purchaser of Nvidia AI chips."
+   ],
+   "case_for": [
+    {
+     "point": "Congressional inquiries aim to clarify the extent of potential security risks and information flows related to advanced technology.",
+     "sources": [
+      2
+     ]
+    },
+    {
+     "point": "Lawmakers have the opportunity to directly question company leadership about the oversight of chip distribution channels and overseas supply chains.",
+     "sources": [
+      2
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Concerns have been raised that advanced US chips may have been smuggled into China and used by the Chinese government to advance artificial intelligence capabilities.",
+     "sources": [
+      2
+     ]
+    },
+    {
+     "point": "Allegations and scrutiny regarding ties to suspected foreign intelligence and potential conflicts of interest pose ongoing governance and security challenges for Nvidia.",
+     "sources": [
+      2,
+      3
+     ]
+    }
+   ],
+   "differ": "The sources emphasize different angles: NPR briefly notes the upcoming congressional questions in the context of broader political chats, The Guardian provides detailed reporting on lawmakers' specific plans to question Jensen Huang about Alice Huang and chip distribution, and The New York Times focuses on separate concerns regarding the Trump family's investments and partnerships with Nvidia.",
+   "background": [
+    {
+     "title": "Nvidia",
+     "url": "https://en.wikipedia.org/w/index.php?search=Nvidia"
+    },
+    {
+     "title": "Artificial intelligence chip export controls",
+     "url": "https://en.wikipedia.org/w/index.php?search=Artificial+intelligence+chip+export+controls"
+    },
+    {
+     "title": "United States congressional committees",
+     "url": "https://en.wikipedia.org/w/index.php?search=United+States+congressional+committees"
+    }
+   ],
+   "related": [
+    {
+     "id": "460dcb69",
+     "date": "2026-11-09",
+     "headline": "Nvidia Investigates CEO Jensen Huang Following Reports of Ties to Suspected Chinese Intelligence"
+    },
+    {
+     "id": "425f7cee",
+     "date": "2026-11-11",
+     "headline": "Nvidia CEO Jensen Huang Faces Investigation Over Alleged Affair With Suspected Chinese Spy"
+    },
+    {
+     "id": "cde854cc",
+     "date": "2026-11-09",
+     "headline": "Nvidia Investigates CEO Jensen Huang Over Relationship With Suspected Chinese Spy"
+    },
+    {
+     "id": "c215a5da",
+     "date": "2026-11-12",
+     "headline": "Nvidia Board Weighs Future of CEO Jensen Huang Amid Espionage and Misconduct Scrutiny"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+    },
+    {
+     "name": "The New York Times",
+     "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+     "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
+    }
+   ]
+  },
+  {
+   "id": "6a2046a1",
+   "category": "Politics",
+   "headline": "Earthquakes Strike Alaska and Los Angeles Region",
+   "summary": "Recent seismic activity has impacted both Alaska and the Los Angeles area in separate events. A powerful magnitude 7.4 earthquake struck near Alaska's Aleutian Islands in the Bering Sea, prompting a temporary tsunami warning and advisory that were later cancelled by authorities.\n\nMeanwhile, a magnitude 5.0 earthquake centered off the coast of California near Manhattan Beach hit the Los Angeles region, accompanied by more than 40 aftershocks. The Southern California tremor caused localized property damage, including shattered windows at Los Angeles International Airport, unplanned safety flaring at nearby oil refineries, and significant inventory losses at local businesses such as a Hermosa Beach wine shop.\n\nOfficials reported no significant injuries or major structural damage from either event. The occurrences highlight the distinct seismic risks in both regions, which are among the most geologically active zones in the United States.",
+   "key_facts": [
+    "A magnitude 7.4 earthquake struck near Alaska's Aleutian Islands, triggering a tsunami warning that was later lifted.",
+    "A magnitude 5.0 earthquake hit about six miles off the coast of Manhattan Beach, California, followed by over 40 aftershocks.",
+    "The Los Angeles earthquake caused shattered windows at LAX, localized damage, and safety flaring at area oil refineries.",
+    "Local officials in Los Angeles reported no significant injuries or structural damage following the California tremor."
+   ],
+   "case_for": [
+    {
+     "point": "Automated safety systems and rapid warnings successfully mitigated immediate public safety risks during both seismic events.",
+     "sources": [
+      1,
+      2
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Unprotected infrastructure and merchandise, such as wine displays and airport terminals, suffered unexpected damage from the tremors and aftershocks.",
+     "sources": [
+      2
+     ]
+    }
+   ],
+   "differ": "The sources report on two geographically separate earthquake events covered by the same publisher, focusing respectively on emergency warnings in Alaska and localized property damage in Los Angeles.",
+   "background": [
+    {
+     "title": "1994 Northridge earthquake",
+     "url": "https://en.wikipedia.org/w/index.php?search=1994+Northridge+earthquake"
+    },
+    {
+     "title": "Ring of Fire",
+     "url": "https://en.wikipedia.org/w/index.php?search=Ring+of+Fire"
+    },
+    {
+     "title": "US Tsunami Warning System",
+     "url": "https://en.wikipedia.org/w/index.php?search=US+Tsunami+Warning+System"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+     "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+     "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "acd94f96",
+   "category": "Politics",
+   "headline": "Republicans Face Internal Divisions and Leadership Challenges Following Midterm Defeats",
+   "summary": "Following recent midterm election losses, the Republican Party is experiencing internal divisions and a battle over its future leadership and direction.\n\nThe conflicts are centered on whether the party should maintain its alignment with President Trump's MAGA movement or pivot in response to the electoral setbacks. A contested battle to lead the party has emerged as an early testing ground for whether Republicans are willing to challenge the president's influence.\n\nThese developments highlight broader strategic disagreements within the party as members assess the causes of the midterm trouncing and determine their path forward.",
+   "key_facts": [
+    "Republicans suffered significant losses in the midterm elections.",
+    "A leadership battle is underway to determine who will head the party following the defeats.",
+    "Internal divisions have surfaced regarding the direction of President Trump's MAGA movement."
+   ],
+   "case_for": [
+    {
+     "point": "Some members view the post-midterm leadership contest as an opportunity to test and potentially reassert independence from President Trump's hold on the party.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "An escalating internal fight over the direction of the MAGA movement risks deepening fractures within the Republican Party following a midterm wipeout.",
+     "sources": [
+      1,
+      2
+     ]
+    }
+   ],
+   "differ": "The sources are thin and generally agree, with one emphasizing the challenge to President Trump's R.N.C. pick and the other focusing more broadly on the ideological split over the MAGA movement.",
+   "background": [
+    {
+     "title": "Republican National Committee",
+     "url": "https://en.wikipedia.org/w/index.php?search=Republican+National+Committee"
+    },
+    {
+     "title": "MAGA movement",
+     "url": "https://en.wikipedia.org/w/index.php?search=MAGA+movement"
+    },
+    {
+     "title": "2026 United States midterm elections",
+     "url": "https://en.wikipedia.org/w/index.php?search=2026+United+States+midterm+elections"
+    }
+   ],
+   "related": [
+    {
+     "id": "4ab67318",
+     "date": "2026-11-08",
+     "headline": "Republicans Face Major Losses as Democrats Surge in 2026 Midterm Elections"
+    },
+    {
+     "id": "bde2c21b",
+     "date": "2026-11-09",
+     "headline": "Trump Says Immigration Crackdown May Have Hurt Republicans in Midterms"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
+     "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html"
+    },
+    {
+     "name": "The New York Times",
+     "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
+     "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
+    }
+   ]
+  },
+  {
+   "id": "9dea9992",
+   "category": "Business",
+   "headline": "Regulators Seize United Fidelity Bank in Largest US Bank Failure Since 2024",
+   "summary": "Federal regulators have seized and shut down United Fidelity Bank, a regional lender based in Evansville, Indiana, with branches across four states and the US Virgin Islands. The Office of the Comptroller of the Currency stated that the bank was in an unsafe or unsound condition to transact business, making it the seventh US bank failure of 2026 and the largest since 2024.\n\nTo manage the fallout, the Federal Deposit Insurance Corporation (FDIC) arranged for North Carolina-based First Citizens Bank to take over all of United Fidelity's $5.9 billion in deposits and assets. First Citizens Bank leadership expressed confidence in the transaction, noting that customers will retain access to their accounts without immediate changes while system conversions are planned for a later date. The FDIC estimates that the bank's closure will cost its deposit insurance fund approximately $1.83 billion.\n\nWhile previous high-profile bank failures like Silicon Valley Bank in 2023 were largely attributed to risk mismanagement and rising interest rates, the exact cause of distress at United Fidelity Bank remains unclear. Federal officials and lawmakers are responding to the situation, with Indiana Senator Jim Banks announcing plans to receive a full briefing and work with regulatory agencies to ensure a smooth transition for depositors.",
+   "key_facts": [
+    "Federal regulators seized and shut down United Fidelity Bank, based in Evansville, Indiana.",
+    "The institution is the seventh US bank failure of 2026 and the largest since 2024.",
+    "First Citizens Bank agreed to take over all $5.9 billion of United Fidelity's deposits and assets.",
+    "The FDIC estimates the closure will cost the deposit insurance fund $1.83 billion.",
+    "Customers will maintain access to their accounts with no immediate operational changes."
+   ],
+   "case_for": [
+    {
+     "point": "First Citizens Bank views the acquisition as financially and strategically compelling, aiming to provide a smooth transition for new customers.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Lawmakers and regulators are actively working to limit the impact on depositors and ensure business continuity.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The closure represents the largest US bank failure since 2024, raising questions following past industry instability.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The failure is projected to cost the FDIC deposit insurance fund $1.83 billion.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The specific causes of distress at United Fidelity Bank have not yet been publicly clarified.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Federal Deposit Insurance Corporation",
+     "url": "https://en.wikipedia.org/w/index.php?search=Federal+Deposit+Insurance+Corporation"
+    },
+    {
+     "title": "Office of the Comptroller of the Currency",
+     "url": "https://en.wikipedia.org/w/index.php?search=Office+of+the+Comptroller+of+the+Currency"
+    },
+    {
+     "title": "Silicon Valley Bank",
+     "url": "https://en.wikipedia.org/w/index.php?search=Silicon+Valley+Bank"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+    }
+   ]
+  },
+  {
+   "id": "d181d157",
+   "category": "Business",
+   "headline": "Premier Energies Acquires 10% Stake in Germany's RCT Space",
+   "summary": "Indian renewable energy manufacturer Premier Energies has agreed to acquire a 10 percent equity stake in Germany-based RCT Space GmbH through a subsidiary. The transaction involves a combination of primary and secondary investments structured as part of a technology partnership, although specific financial terms were not disclosed by the companies.\n\nRCT Space, which is a part of the RCT Group, specializes in developing radiation-hardened solar cells designed for satellites and other space applications. Through this agreement, Premier Energies intends to enter the space-grade solar cell and module segment, making it one of the first Indian solar manufacturers to do so. The firm plans to utilize its existing PERC and TOPCon production lines in Hyderabad to manufacture these space-grade solar cells.\n\nIn addition to the manufacturing plans, the two companies will jointly establish a dedicated research and development center in India centered on RCT Space's patented technologies. Leadership from both firms noted that the collaboration aims to merge German space photovoltaic engineering expertise with Indian manufacturing scale, targeting the global space industry while supporting India's self-reliance in critical technologies.",
+   "key_facts": [
+    "Premier Energies is acquiring a 10% equity stake in Germany-based RCT Space GmbH through a subsidiary.",
+    "The partnership is structured as a mix of primary and secondary transactions alongside a technology agreement.",
+    "Financial details of the acquisition were not disclosed in company statements.",
+    "Premier Energies plans to manufacture space-grade solar cells on its existing PERC and TOPCon production lines in Hyderabad.",
+    "The two companies will jointly establish a dedicated R&D center in India focusing on space solar technology."
+   ],
+   "case_for": [
+    {
+     "point": "The partnership allows Premier Energies to become one of the first Indian solar manufacturers to enter the space solar cell and module segment.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Combines German space-PV engineering expertise with Indian manufacturing scale to serve the global space industry and support India's self-reliance in critical technologies.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "The collaboration includes establishing a dedicated R&D center in India utilizing RCT Space's patented technologies.",
+     "sources": [
+      1,
+      2
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The financial details and transaction value of the acquisition were not disclosed by the companies.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Premier Energies' shares have recently experienced downward pressure, being down over recent trading sessions and months prior to the announcement.",
+     "sources": [
+      2
+     ]
+    }
+   ],
+   "differ": "The Economic Times included additional context regarding Premier Energies' recent share price performance and market trends, whereas The Hindu BusinessLine focused strictly on the corporate partnership and manufacturing plans.",
+   "background": [
+    {
+     "title": "Premier Energies",
+     "url": "https://en.wikipedia.org/w/index.php?search=Premier+Energies"
+    },
+    {
+     "title": "Solar cell",
+     "url": "https://en.wikipedia.org/w/index.php?search=Solar+cell"
+    },
+    {
+     "title": "Photovoltaics",
+     "url": "https://en.wikipedia.org/w/index.php?search=Photovoltaics"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "title": "Premier Energies to acquire 10% stake in Germany-based RCT Space GmbH",
+     "url": "https://www.thehindubusinessline.com/companies/premier-energies-to-acquire-10-stake-in-germany-based-rct-space-gmbh/article71760524.ece"
+    },
+    {
+     "name": "The Economic Times",
+     "title": "Premier Energies shares rise up to 2% as it agrees to acquire 10% stake in Germany’s RCT Space GmbH",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/premier-energies-shares-rise-up-to-2-as-it-agrees-to-acquire-10-stake-in-germanys-rct-space-gmbh/articleshow/136282196.cms"
+    }
+   ]
+  },
+  {
+   "id": "44577350",
+   "category": "Business",
+   "headline": "Stock Markets React to Tech Sector Trends and Volatility",
+   "summary": "Global stock markets are heading toward their worst month since March following a turbulent November characterized by significant volatility in the tech sector. Investor concerns regarding artificial intelligence, alongside the brief resignation of Nvidia’s Jensen Huang, triggered a wave of selling that heavily impacted major indices. The tech-focused Nasdaq Composite experienced a bumpy month, dropping 5.15% following a 5.3% tumble in October, while the broader S&P 500 headed for its worst month in eight months with a 3.73% decline.\n\nDespite the downward pressure, markets saw a late-month rebound as some investors were drawn back by lower prices, leading the Nasdaq to jump 2.3% on a recent Friday. Analysts noted that while volatility has eased temporarily, it remains to be seen whether the calmer footing will persist into December. Additionally, stabilization measures introduced by stock market authorities in South Korea, Taiwan, and China helped support markets throughout the month, while market participants continue to look toward potential end-of-year rallies.\n\nIn currency and banking developments, the British pound faced its largest monthly fall since July 2025, dropping nearly 2.4% against the US dollar in November. Meanwhile, British authorities announced that Bank Sepah International Plc, the UK subsidiary of an Iranian lender subject to United Nations sanctions, is petitioning to enter administration after being deemed likely to fail. Officials emphasized that the institution had a limited presence and played no critical roles in Britain's financial system, with customer deposits up to £120,000 protected under standard guarantees.",
+   "key_facts": [
+    "MSCI’s World Index of global stock markets is down 3.8% in November, marking the biggest monthly drop since March.",
+    "The tech-focused Nasdaq Composite dropped 5.15% in November following a 5.3% tumble in October.",
+    "The brief resignation of Nvidia's Jensen Huang contributed to concerns that the artificial intelligence boom might be stumbling.",
+    "Stabilization methods announced by stock market authorities in South Korea, Taiwan, and China helped support markets.",
+    "The British pound fell nearly 2.4% against the US dollar in November, its biggest monthly drop since July 2025."
+   ],
+   "case_for": [
+    {
+     "point": "A late-month market rebound and a 2.3% jump in the Nasdaq indicate that some investors are finding value and returning to tech stocks at lower prices.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Market participants hold out hope that a traditional Santa Rally could redeem the calendar year's returns.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Stabilization efforts by authorities in South Korea, Taiwan, and China provided necessary support to international markets during a volatile period.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Artificial intelligence fears and tech sector instability triggered a severe sell-off, creating the worst monthly performance for global stocks since March.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Analysts advise caution and suggest waiting a few more sessions to ensure the period of high stress has truly ended.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Broader economic strains include the British pound experiencing its largest monthly fall since July 2025 and a UK-based bank entering administration.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Nasdaq Composite",
+     "url": "https://en.wikipedia.org/w/index.php?search=Nasdaq+Composite"
+    },
+    {
+     "title": "Artificial intelligence commercialization",
+     "url": "https://en.wikipedia.org/w/index.php?search=Artificial+intelligence+commercialization"
+    },
+    {
+     "title": "Bank Sepah International",
+     "url": "https://en.wikipedia.org/w/index.php?search=Bank+Sepah+International"
+    }
+   ],
+   "related": [
+    {
+     "id": "7f215e70",
+     "date": "2026-10-31",
+     "headline": "US Tech Stocks Plunge Amid Rising AI Spending Concerns"
+    },
+    {
+     "id": "24d372ec",
+     "date": "2026-11-23",
+     "headline": "Global Stock Markets and Tech Shares Experience Major Sell-Off"
+    },
+    {
+     "id": "0d3eb33f",
+     "date": "2026-11-08",
+     "headline": "Global Stocks and AI Shares See Volatility Following Sell-Off and Recovery"
+    },
+    {
+     "id": "f5ec9045",
+     "date": "2026-11-19",
+     "headline": "Tech leaders react to Nvidia board's decision regarding Jensen Huang's departure"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Stock markets head for worst month since March after tech stock wobble – business live",
+     "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates"
+    }
+   ]
+  },
+  {
+   "id": "0b9db8be",
+   "category": "Tech",
+   "headline": "Nvidia CEO Jensen Huang Testifies Before Congress Amid National Security and Misconduct Inquiries",
+   "summary": "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress in a series of closed-door and public hearings following his recent resignation and rapid reinstatement. The hearings follow revelations surrounding his personal relationships, including an affair with Alice Huang, the former head of Singapore-based Megaspeed and an alleged Chinese spy. Lawmakers intend to question Huang regarding potential national security risks, specifically whether advanced Nvidia microchips were smuggled to China through intermediaries in violation of US export restrictions.\n\nIn addition to national security concerns, lawmakers are examining Nvidia's internal corporate culture, highlighting a second affair between Huang and a long-time executive who reported directly to him, Kimberly Powell. The congressional scrutiny involves members of multiple House committees, including intelligence and foreign affairs, as well as the Senate Banking Committee. Nvidia General Counsel Tim Teter is also scheduled to face questioning from House committee members.\n\nThe bipartisan inquiries come despite Huang's reinstatement to the company just 11 days after his initial resignation, and despite statements from both Huang and US President Donald Trump asserting that national security was not compromised. Multiple investigations remain ongoing, including probes by the FBI, US officials into Megaspeed, and internal reviews by Nvidia.",
+   "key_facts": [
+    "Nvidia CEO Jensen Huang is testifying before both houses of Congress in closed-door and public sessions.",
+    "Lawmakers are questioning Huang about his relationship with Alice Huang, an alleged Chinese spy and former boss of Singapore-based Megaspeed.",
+    "Congressional inquiries focus on whether Nvidia chips were improperly funneled to China, bypassing US export restrictions.",
+    "Huang is also facing questions regarding corporate culture and a second affair with long-time Nvidia executive Kimberly Powell.",
+    "Nvidia General Counsel Tim Teter is scheduled for separate questioning during the closed-door House committee sessions."
+   ],
+   "case_for": [
+    {
+     "point": "Nvidia's board and CEO Jensen Huang have maintained that there is no evidence national security was put at risk by company operations or leadership actions.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "US President Donald Trump has stated publicly that Huang did not put national security at risk.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Lawmakers from both political parties express serious national security concerns regarding potential chip smuggling to China via regional intermediaries like Megaspeed.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Critics and congressional leaders question the corporate culture at Nvidia, citing undisclosed relationships between the CEO and direct subordinates.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Lawmakers and officials remain skeptical of Huang's return as CEO and have raised concerns regarding political intervention in his reinstatement.",
+     "sources": [
+      2
+     ]
+    }
+   ],
+   "differ": "The BBC provides detailed background on the specific nature of the investigations and relationships involving Jensen Huang, whereas The Verge focuses more precisely on the logistics and schedule of the congressional committee appearances for both Huang and Nvidia General Counsel Tim Teter.",
+   "background": [
+    {
+     "title": "Nvidia",
+     "url": "https://en.wikipedia.org/w/index.php?search=Nvidia"
+    },
+    {
+     "title": "US export controls on microchips",
+     "url": "https://en.wikipedia.org/w/index.php?search=US+export+controls+on+microchips"
+    },
+    {
+     "title": "Corporate governance",
+     "url": "https://en.wikipedia.org/w/index.php?search=Corporate+governance"
+    }
+   ],
+   "related": [
+    {
+     "id": "425f7cee",
+     "date": "2026-11-11",
+     "headline": "Nvidia CEO Jensen Huang Faces Investigation Over Alleged Affair With Suspected Chinese Spy"
+    },
+    {
+     "id": "0aa4492d",
+     "date": "2026-11-24",
+     "headline": "Trump Faces Bipartisan Backlash Over Nvidia CEO Reinstatement Intervention"
+    },
+    {
+     "id": "460dcb69",
+     "date": "2026-11-09",
+     "headline": "Nvidia Investigates CEO Jensen Huang Following Reports of Ties to Suspected Chinese Intelligence"
+    },
+    {
+     "id": "cde854cc",
+     "date": "2026-11-09",
+     "headline": "Nvidia Investigates CEO Jensen Huang Over Relationship With Suspected Chinese Spy"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+     "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Verge",
+     "title": "Jensen Huang scheduled to testify before Congress this week",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    }
+   ]
+  },
+  {
+   "id": "b052e57a",
+   "category": "Tech",
+   "headline": "Actors Call for Legal Action and Personality Rights Against Unauthorized AI Deepfakes",
+   "summary": "Prominent actors, including Cate Blanchett, Kate Winslet, Ian McKellen, Kenneth Branagh, and Judi Dench, have signed an open letter urging the UK government to introduce \"personality rights\" to protect individuals from unauthorized AI deepfakes.\n\nThe performers' trade union Equity is advocating for copyright protections that cover an individual's voice, mannerisms, movements, and physical appearance, allowing people to control and license their likeness while preventing malicious digital replicas.\n\nThe open letter also criticizes artificial intelligence companies for what it describes as the industrial-scale theft of artistic works. While existing laws make it illegal to create or share fake intimate images without permission, legal experts note that current UK protections regarding digital replicas and performance rights are indirect or often held by third-party studios rather than the performers themselves.\n\nIn response, the Department for Digital, Culture, Media and Sport stated that it plans to launch a consultation on digital replicas before the end of the year to explore safeguarding image rights while protecting legitimate innovation.",
+   "key_facts": [
+    "Actors including Cate Blanchett, Kate Winslet, and Ian McKellen signed an open letter urging government action against AI deepfakes.",
+    "The performers' union Equity is seeking personality rights and property rights to cover a person's voice, mannerisms, movements, and physical appearance.",
+    "The open letter accuses AI companies of the industrial-scale theft of artistic works.",
+    "The UK Department for Digital, Culture, Media and Sport announced plans to launch a consultation on digital replicas before the end of the year."
+   ],
+   "case_for": [
+    {
+     "point": "New legislation is necessary to give individuals direct control over their own voice, mannerisms, movements, and physical appearance to prevent malicious and unauthorized digital replicas.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Establishing proper property and personality rights would allow performers to legally license the use of their likeness and object to abusive replicas.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Current UK legal protections regarding digital replicas are indirect, and performance rights are often controlled by third parties like film studios rather than the actors themselves.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Policymakers face the complex challenge of balancing the safeguarding of image rights with protecting legitimate technological innovation.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Artificial intelligence in the creative arts",
+     "url": "https://en.wikipedia.org/w/index.php?search=Artificial+intelligence+in+the+creative+arts"
+    },
+    {
+     "title": "Right of publicity",
+     "url": "https://en.wikipedia.org/w/index.php?search=Right+of+publicity"
+    },
+    {
+     "title": "Copyright law in the United Kingdom",
+     "url": "https://en.wikipedia.org/w/index.php?search=Copyright+law+in+the+United+Kingdom"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+    }
+   ]
+  },
+  {
+   "id": "b4a2fbe1",
+   "category": "Tech",
+   "headline": "RuneScape Developer Jagex Urges Password Changes Following Security Breach",
+   "summary": "Developer Jagex reported that RuneScape and Old School RuneScape experienced a temporary outage on Saturday after detecting unauthorized access to its systems. The company subsequently confirmed a security breach that exposed millions of player email addresses, alongside potentially hashed passwords and authenticator information.\n\nFollowing the incident, service has been restored, but Jagex is strongly advising all players to immediately update their passwords as a precaution. The developer noted that while decrypting hashed passwords is very difficult, taking early action is recommended. Additionally, authenticator apps used for two-factor authentication were temporarily disabled, requiring players to sign in via email authentication until they can reset their preferred methods.\n\nJagex stated that payment details, game information, and other sensitive data remained unexposed during the breach. The company has promised to provide further information later in the week regarding compensation for lost game time, while also warning users to stay vigilant against potential phishing scams.",
+   "key_facts": [
+    "RuneScape and Old School RuneScape went offline Saturday following unauthorized access to developer Jagex's systems.",
+    "The breach exposed millions of player email addresses and potentially hashed passwords and authenticator information.",
+    "Jagex confirmed that payment details and game information were not exposed.",
+    "Two-factor authenticator apps were temporarily disabled, requiring users to log in via email.",
+    "Jagex advised players to change their passwords immediately and remain vigilant against phishing scams."
+   ],
+   "case_for": [
+    {
+     "point": "Jagex acted quickly to restore service and transparently communicate the breach to its player base.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The developer pledged to compensate players for lost time with more details to come.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Millions of player email addresses and potentially hashed passwords were exposed in the breach.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Players must temporarily use less secure email authentication and remain alert to potential phishing scams.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "RuneScape",
+     "url": "https://en.wikipedia.org/w/index.php?search=RuneScape"
+    },
+    {
+     "title": "Jagex",
+     "url": "https://en.wikipedia.org/w/index.php?search=Jagex"
+    },
+    {
+     "title": "Password hashing",
+     "url": "https://en.wikipedia.org/w/index.php?search=Password+hashing"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Verge",
+     "title": "RuneScape breached, dev says change your password ASAP",
+     "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+    }
+   ]
+  },
+  {
+   "id": "284b1852",
+   "category": "Science",
+   "headline": "NHS to Introduce Routine Genomic Liquid Biopsy Tests for Cancer of Unknown Primary",
+   "summary": "NHS bosses in England have announced a nationally commissioned programme to offer routine genomic liquid biopsy blood tests to thousands of patients with cancer of unknown primary (CUP). Described as a world-first national programme, the initiative aims to help approximately 4,000 patients a year whose primary cancer site cannot be identified through traditional scans, biopsies, and other tests.\n\nCUP is a rare form of cancer that accounts for about 2% to 5% of cancers globally and serves as the fourth leading cause of cancer-related death. The new blood test works by analysing tiny fragments of circulating tumour DNA shed by cancer cells into the bloodstream. By examining the patterns of these DNA fragments, doctors can identify the tissue or cell type of origin, helping them match patients with more effective treatments or clinical trials more quickly.\n\nMedical professionals and researchers have welcomed the rollout. Prof Peter Johnson, NHS national clinical director for cancer, noted that the test helps solve a crucial diagnostic puzzle, while clinicians like Prof Natalie Cook emphasized that genomic testing opens up previously unavailable treatment options. Furthermore, experts point out that identifying the specific cancer type allows for targeted therapies rather than older, untargeted approaches, though Cancer Research UK notes that additional research is still needed to fully understand how these cancers start.",
+   "key_facts": [
+    "NHS England is introducing a routine genomic liquid biopsy testing programme for about 4,000 patients a year with cancer of unknown primary (CUP).",
+    "CUP accounts for approximately 2-5% of global cancers and is the fourth leading cause of cancer-related death.",
+    "The blood test analyses circulating tumour DNA (ctDNA) fragments shed into the bloodstream to identify the primary cancer site.",
+    "UK research found that blood testing successfully identified cancers in more participants than traditional tissue testing.",
+    "The initiative is described by health bosses as the world's first national programme of its kind."
+   ],
+   "case_for": [
+    {
+     "point": "Enables doctors to identify the primary source of 'mystery' cancers that cannot be found using traditional scans and tissue biopsies.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Allows patients to receive targeted cancer treatments and clinical trials sooner, replacing older, less effective untargeted therapies.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "UK research demonstrates that blood testing can successfully identify cancers in a greater number of participants compared to tissue testing.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "More research is still required to better understand how these specific cancers start.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Liquid biopsy",
+     "url": "https://en.wikipedia.org/w/index.php?search=Liquid+biopsy"
+    },
+    {
+     "title": "Cancer of unknown primary",
+     "url": "https://en.wikipedia.org/w/index.php?search=Cancer+of+unknown+primary"
+    },
+    {
+     "title": "Circulating tumor DNA",
+     "url": "https://en.wikipedia.org/w/index.php?search=Circulating+tumor+DNA"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+     "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers"
+    }
+   ]
+  },
+  {
+   "id": "bbf2a52d",
+   "category": "Science",
+   "headline": "Europe Prepares to Decide on Continent's First Human Space Programme",
+   "summary": "European leaders are scheduled to meet in Rome on 15 December to vote on launching the continent's first human spaceflight programme. The initiative carries an estimated ultimate cost of €10bn (£8.4bn) and would involve building a European space shuttle alongside necessary launch and landing infrastructure, likely situated in French Guiana.\n\nProponents of the programme argue that it is urgently needed to reduce Europe's reliance on the United States and other global powers for crewed space travel. Officials point to shifting geopolitical conditions, potential changes in US administration policies, and the rapid commercialisation of space by private actors as vulnerabilities that make European space sovereignty essential.\n\nThe project would represent Europe's first serious attempt at an independent human space programme since the Hermes space plane project was abandoned in 1992 due to rising costs. While relations with NASA remain strong, supporters contend that developing independent capabilities will keep European taxpayer funds within the domestic economy and protect local industries from being sidelined by expanding American competitors.",
+   "key_facts": [
+    "European ministers will meet in Rome on 15 December to decide on the human space programme.",
+    "The proposed programme is estimated to cost €10bn (£8.4bn).",
+    "Infrastructure would likely include a European space shuttle and launch pads in French Guiana.",
+    "Europe has not attempted an independent human space programme since the Hermes project was abandoned in 1992.",
+    "The European Space Agency (Esa) currently has 11 active astronauts, with four scheduled to visit the ISS via NASA next year."
+   ],
+   "case_for": [
+    {
+     "point": "Establishing European space sovereignty and reducing dependence on the United States, Russia, and China.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Retaining taxpayer investment within the European economy to support local high-tech engineering and prevent domestic companies from being pushed out of the market.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Mitigating risks posed by shifting geopolitical circumstances, potential changes in US administration priorities, and uncertainties regarding future foreign access to US spaceflights.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The programme involves a substantial financial commitment with an ultimate cost of €10bn (£8.4bn).",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Past European efforts, such as the 1992 Hermes project, had to be abandoned during development due to rising costs.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "European Space Agency",
+     "url": "https://en.wikipedia.org/w/index.php?search=European+Space+Agency"
+    },
+    {
+     "title": "Guiana Space Centre",
+     "url": "https://en.wikipedia.org/w/index.php?search=Guiana+Space+Centre"
+    },
+    {
+     "title": "Hermes spaceplane",
+     "url": "https://en.wikipedia.org/w/index.php?search=Hermes+spaceplane"
+    }
+   ],
+   "related": [
+    {
+     "id": "8a661eef",
+     "date": "2026-11-29",
+     "headline": "Europe to Decide on Continent's First Human Space Programme"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+     "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa"
+    }
+   ]
+  },
+  {
+   "id": "a8f9f552",
+   "category": "Health",
+   "headline": "Investigation launched into E.coli outbreak linked to a nursery",
+   "summary": "An investigation has been initiated regarding an outbreak of E.coli linked to a nursery in the Southern Health Trust area. The Public Health Agency (PHA) announced that it is managing the outbreak, though it has not publicly named the specific nursery or disclosed the exact number of children affected.\n\nThe outbreak involves Shiga toxin-producing Escherichia coli (STEC), a contagious group of bacteria. Symptoms of STEC infection can include diarrhoea, stomach cramps, and a fever, with most individuals recovering within five to seven days. However, health officials note that a small proportion of patients—predominantly children—can develop serious, life-threatening conditions, including kidney failure.\n\nIn response to the outbreak, the PHA and the Southern Trust are collaborating with the management of the nursery to implement relevant public health actions. Advice has been issued to parents, guardians, and staff outlining necessary steps to take and how to minimize the spread of the infection. Public health guidance generally advises that anyone experiencing symptoms should stay away from work, school, or childcare until 48 hours have passed since their last episode of vomiting or diarrhoea.\n\nInfection with STEC can occur through various transmission routes, such as consuming contaminated food that is undercooked, eating improperly washed salad items, drinking infected water, handling contaminated food, having close contact with animals, or coming into contact with infected individuals.",
+   "key_facts": [
+    "An investigation is underway for an E.coli outbreak linked to a nursery in the Southern Health Trust area.",
+    "The Public Health Agency (PHA) is managing the outbreak alongside the Southern Trust.",
+    "The specific nursery and the number of affected children have not been named or confirmed by the PHA.",
+    "The outbreak involves Shiga toxin-producing Escherichia coli (STEC), which is contagious.",
+    "Public health guidance advises symptomatic individuals to stay away from work, school, or childcare until 48 hours after symptoms cease."
+   ],
+   "case_for": [
+    {
+     "point": "Public health authorities and the Southern Trust are actively managing the outbreak and working directly with nursery management to contain the spread.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Clear guidance and advice on prevention and steps to reduce the spread of infection have been provided to parents, guardians, and staff.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The outbreak involves a contagious strain of bacteria (STEC) that can potentially cause severe, life-threatening conditions such as kidney failure, especially in children.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The Public Health Agency did not name the nursery or confirm how many children have been affected, which may leave parents with limited specific details.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Escherichia coli O157:H7",
+     "url": "https://en.wikipedia.org/w/index.php?search=Escherichia+coli+O157%3AH7"
+    },
+    {
+     "title": "Public Health Agency",
+     "url": "https://en.wikipedia.org/w/index.php?search=Public+Health+Agency"
+    },
+    {
+     "title": "Food safety",
+     "url": "https://en.wikipedia.org/w/index.php?search=Food+safety"
+    }
+   ],
+   "related": [
+    {
+     "id": "974885a6",
+     "date": "2026-11-29",
+     "headline": "Investigation Launched Into E.coli Outbreak Linked to Nursery"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Investigation under way into E.coli outbreak linked to nursery",
+     "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "bcf9b601",
+   "category": "Health",
+   "headline": "Study Suggests Millions of UK Adults Would Refuse Vaccinations",
+   "summary": "Research conducted by the Royal Society for Public Health indicates that a significant minority of UK adults would refuse vaccinations for themselves or their children. When surveyed, 12% of adults chose not to get vaccinated when offered, and 7% stated they would refuse vaccination for their children. Extrapolated to the entire UK population, these findings suggest that more than 6 million adults and up to 1 million children under 18 could decline immunization.\n\nThe findings come amid broader concerns regarding declining routine immunisation rates in the UK, which remain lower than those in comparable European countries. The UK Health Security Agency recently reported that two-thirds of pregnant women, patients with long-term health conditions, and school-age children remain unvaccinated against flu, prompting NHS England to launch a catch-up campaign. Additionally, a House of Lords report highlighted a widening gap in MMR vaccination rates between the most and least deprived areas.\n\nExperts and the report from the Commission on Access to Vaccines point to several contributing factors, including misinformation, vaccine hesitancy, and practical obstacles such as difficulty booking or traveling to appointments. The research also noted that many patients lack clarity regarding their immunisation status and rely on text messages rather than direct conversations with healthcare professionals. Former health minister James Bethell remarked that people have to \"jump through hoops\" to stay up to date, while former UKHSA chief executive Prof Jenny Harries emphasized the importance of viewing vaccination as a routine part of protecting health.",
+   "key_facts": [
+    "Research by the Royal Society for Public Health suggests more than 6 million UK adults and up to 1 million children under 18 would refuse vaccinations.",
+    "Survey results showed 12% of adults chose not to get vaccinated when offered, and 7% would not allow their child to be vaccinated.",
+    "NHS England initiated a catch-up campaign providing 6,000 pharmacy appointments following low flu vaccine uptake.",
+    "A House of Lords report noted that the gap in MMR vaccination rates between the most and least deprived areas widened significantly between 2016 and 2025.",
+    "Just under 40% of surveyed individuals learned about vaccines via text message rather than through conversations with health professionals."
+   ],
+   "case_for": [
+    {
+     "point": "Immunisation prevents up to 5 million global deaths annually from serious diseases like diphtheria, tetanus, and measles.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Protecting children and communities through vaccination is viewed by health officials as an essential public health measure and a routine way to prevent illness.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Many individuals face logistical barriers, difficulties booking or attending appointments, and a lack of direct communication with healthcare professionals.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Misinformation, hesitancy, and widening socio-economic inequalities contribute to under-immunisation and place hundreds of thousands of schoolchildren at risk.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Vaccination hesitancy",
+     "url": "https://en.wikipedia.org/w/index.php?search=Vaccination+hesitancy"
+    },
+    {
+     "title": "World Health Organization",
+     "url": "https://en.wikipedia.org/w/index.php?search=World+Health+Organization"
+    },
+    {
+     "title": "NHS England",
+     "url": "https://en.wikipedia.org/w/index.php?search=NHS+England"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "More than 6 million UK adults would refuse vaccinations, study suggests",
+     "url": "https://www.theguardian.com/society/2026/nov/30/millions-of-uk-adults-would-refuse-vaccinations-study-suggests"
+    }
+   ]
+  },
+  {
+   "id": "e1052b37",
+   "category": "Environment",
+   "headline": "Snowy Hydro Warned Government of Cost Pressures Months Before Public Disclosure",
+   "summary": "An ongoing inquiry has revealed that Snowy Hydro warned federal finance department officials about significant cost pressures facing the Snowy 2.0 expansion months before the price increase was publicly disclosed. According to a submission by finance department deputy secretary Marisa Purvis-Smith, reports from March 2025 indicated strain on the project's targets, with potential for substantial increases communicated through preliminary scenarios and analysis.\n\nOriginally estimated at $2 billion when first announced in 2017 by the Turnbull government, the project has faced repeated delays and budget revisions. The price tag was previously revised to nearly $13 billion in 2023, and a recent project reset revealed costs could reach between $22.2 billion and $25 billion, with full commissioning now expected in 2029. Energy Minister Chris Bowen noted that completing the project remains the responsible course of action while the government considers additional oversight.\n\nIn response to the timeline, the political opposition has accused the Labor government of attempting to conceal the scale of the cost blowout. Meanwhile, the inquiry continues to examine whether Snowy Hydro is effectively managing the infrastructure expansion, which involves linking two existing reservoirs with lengthy tunnels in the Kosciuszko national park.",
+   "key_facts": [
+    "Snowy Hydro warned the federal government of significant cost pressure on the expansion in March 2025.",
+    "The new cost estimate of at least $22.2bn, with contingencies up to $25bn, was revealed to the public later.",
+    "The project's original 2017 estimate was $2 billion under the Turnbull government.",
+    "Construction is now expected to be completed by the end of the decade, around 2029.",
+    "The opposition accused the government of trying to hide the scale of the blowout."
+   ],
+   "case_for": [
+    {
+     "point": "Completing the Snowy 2.0 project remains the responsible course of action to secure future energy capacity.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The government is actively considering additional project oversight and measures to achieve value for money.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The project has suffered massive cost blowouts and delays, growing to roughly 12 times its original estimate.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The opposition criticized the government, accusing it of attempting to hide the true scale of the financial blowouts from the public.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Snowy Hydro",
+     "url": "https://en.wikipedia.org/w/index.php?search=Snowy+Hydro"
+    },
+    {
+     "title": "Snowy 2.0",
+     "url": "https://en.wikipedia.org/w/index.php?search=Snowy+2.0"
+    },
+    {
+     "title": "Kosciuszko National Park",
+     "url": "https://en.wikipedia.org/w/index.php?search=Kosciuszko+National+Park"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost"
+    }
+   ]
+  },
+  {
+   "id": "91c25c4e",
+   "category": "Environment",
+   "headline": "Discovery of Bovine TB in Dead Beavers Raises Questions Over English Reintroductions",
+   "summary": "The future of wild beaver reintroductions in England faces scrutiny following the discovery of two dead beavers carrying bovine tuberculosis (bTB), a disease that can be devastating to cattle herds. Beavers were hunted to extinction in England around 400 years ago and have been returning through escapes and formal reintroduction projects, with current estimates placing their wild population between 600 and 800.\n\nThe findings have prompted differing responses from farming and wildlife organizations. The National Farmers’ Union (NFU) and individual farmers have called for a review or halt to release schemes, questioning why disease risks were not fully considered and expressing concern over beavers acting as a vector for bTB. Conversely, wildlife advocates argue that the risk is being overstated and maintain that the animals likely contracted the disease from livestock via contaminated slurry poured into rivers.\n\nNatural England stated it would take a precautionary approach to future beaver releases, leading to concerns from conservationists that the programme might stall. The Wildlife Trusts, which plan to release 100 beavers on their nature reserves, emphasize that extensive screening and evidence are already required for every individual beaver released.",
+   "key_facts": [
+    "Two dead beavers in England were found with bovine tuberculosis (bTB).",
+    "Bovine tuberculosis is a disease that can be devastating to cattle herds and is the justification for mass badger culls.",
+    "Wild beaver populations in England are estimated between 600 and 800, following their extinction 400 years ago.",
+    "The National Farmers’ Union has called for a review of the beaver release scheme.",
+    "Natural England stated it would take a precautionary approach to beaver releases."
+   ],
+   "case_for": [
+    {
+     "point": "Beaver reintroductions provide ecological benefits and are supported by rigorous screening processes and precautionary measures by conservation groups.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Wildlife advocates argue that beavers likely contracted bovine tuberculosis from livestock through contaminated slurry in rivers rather than spreading it themselves.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The presence of bovine tuberculosis in beavers poses a disease risk to cattle herds, raising concerns among farmers who call for a review or halt of release schemes.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Critics question why the disease risk was not fully considered before beaver reintroduction projects were permitted.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Bovine tuberculosis",
+     "url": "https://en.wikipedia.org/w/index.php?search=Bovine+tuberculosis"
+    },
+    {
+     "title": "Beaver reintroduction in the United Kingdom",
+     "url": "https://en.wikipedia.org/w/index.php?search=Beaver+reintroduction+in+the+United+Kingdom"
+    },
+    {
+     "title": "National Farmers' Union",
+     "url": "https://en.wikipedia.org/w/index.php?search=National+Farmers%27+Union"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
+     "url": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle"
+    }
+   ]
+  },
+  {
+   "id": "bf510135",
+   "category": "Sports",
+   "headline": "Arsenal and Manchester City Draw 2-2 Amid Late VAR Controversy",
+   "summary": "Arsenal and Manchester City played out a 2-2 draw at the Emirates Stadium in a match dominated by video assistant referee decisions and late drama. Manchester City twice took the lead through goals from Erling Haaland and Enzo Fernandez, but Arsenal responded on both occasions with equalisers from Kai Havertz and Jurrien Timber.\n\nThe match featured several flashpoints that drew fierce reactions, including a first-half incident involving a potential red card for Arsenal defender Jurrien Timber for a hair pull on Jeremy Doku. Complaints from Manchester City also focused on Timber's second-half equalising goal, where questions were raised over whether the ball struck his arm and whether goalkeeper Gianluigi Donnarumma was fouled.\n\nThe most controversial moment arrived in the dying seconds of the game during a corner routine, when a header from City's Josko Gvardiol struck Arsenal substitute Viktor Gyokeres on the hand inside the penalty area. Referee John Brooks and VAR Darren England reviewed the incident and decided against awarding a penalty, concluding the ball hit Gyokeres' tucked-in hand and that the play was not deliberate.\n\nFollowing the final whistle, Manchester City expressed strong dissatisfaction with the officiating, announcing plans to write formally to Pro Ref to request a full explanation of the key decisions. City manager Enzo Maresca and midfielder Elliott Anderson voiced frustration over the outcomes, while pundits and former players sharply criticized the decision not to award a late penalty. The draw leaves defending champions Arsenal six points clear at the top of the Premier League table.",
+   "key_facts": [
+    "Arsenal and Manchester City drew 2-2 at the Emirates Stadium.",
+    "Manchester City's goals were scored by Erling Haaland and Enzo Fernandez, while Arsenal replied through Kai Havertz and Jurrien Timber.",
+    "In stoppage time, a goal-bound header from Josko Gvardiol struck Viktor Gyokeres on the hand in the penalty area.",
+    "VAR Darren England and referee John Brooks reviewed the late incident and decided against awarding a penalty.",
+    "Manchester City announced they would formally write to Pro Ref to request an explanation of the key decisions."
+   ],
+   "case_for": [
+    {
+     "point": "Manchester City maintained they should have been awarded a late penalty and won the match.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The on-field decision and VAR review correctly judged that Viktor Gyokeres' arm was tucked in and the contact was not deliberate.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Manchester City officials and players argued they were on the receiving end of several unfair decisions, including a potential red card and fouls leading to goals.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Pundits criticized the decision not to penalize Gyokeres' handball in the final seconds, calling it a clear penalty.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "The sources generally align on the core match facts and controversial incidents, though different outlets emphasize varying levels of analytical commentary or focus specifically on the match report versus broader title race implications.",
+   "background": [
+    {
+     "title": "Video assistant referee",
+     "url": "https://en.wikipedia.org/w/index.php?search=Video+assistant+referee"
+    },
+    {
+     "title": "Premier League financial rules",
+     "url": "https://en.wikipedia.org/w/index.php?search=Premier+League+financial+rules"
+    },
+    {
+     "title": "Arsenal F.C. 2026-27 season",
+     "url": "https://en.wikipedia.org/w/index.php?search=Arsenal+F.C.+2026-27+season"
+    }
+   ],
+   "related": [
+    {
+     "id": "4ffb5c93",
+     "date": "2026-11-08",
+     "headline": "Nottingham Forest Defeats Manchester City as Arsenal Extends Premier League Lead"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC Sport",
+     "title": "Arsenal and Man City play out controversy-filled draw",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC Sport",
+     "title": "Arsenal not at their best - but do they have realistic title rivals?",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
+     "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league"
+    },
+    {
+     "name": "The Hindu",
+     "title": "Arsenal survive late VAR drama to draw 2-2 with Man City",
+     "url": "https://www.thehindu.com/sport/football/arsenal-survive-late-var-drama-to-draw-2-2-with-man-city/article71758865.ece"
+    }
+   ]
+  },
+  {
+   "id": "0920b0b1",
+   "category": "Sports",
+   "headline": "Kimi Antonelli wins F1 Qatar Grand Prix as teammate George Russell hindered by debris",
+   "summary": "Mercedes driver Kimi Antonelli secured his 10th victory of the Formula 1 season at the Qatar Grand Prix in Lusail, finishing ahead of teammate George Russell. Russell had claimed pole position and led the early stages of the race, but his car picked up track debris on the second lap after Racing Bulls' Arvid Lindblad struck a marker board. The resulting carbon-fibre and polystyrene damage lodged under Russell's car, costing him significant lap time and severely impacting his aerodynamic performance.\n\nDespite the misfortune, Russell managed to finish in second place, securing a 1-2 finish for Mercedes and moving up in the driver standings with one race remaining. During the closing stages of the race, newly crowned world champion Antonelli offered over team radio to hand the victory back to Russell to assist with his championship standings. However, Mercedes team principal Toto Wolff and the team denied the request, citing the gap between the drivers and noting that Verstappen's fourth-place finish had already settled the battle.\n\nBoth drivers and team management reflected on a race defined by dominant Mercedes pace offset by another stroke of bad luck for Russell. Team boss Toto Wolff described the incident as a continuation of a jinxed season for the British driver, who expressed frustration over track debris and a year marked by multiple technical issues and incidents. Meanwhile, Oscar Piastri joined the podium alongside the two Mercedes drivers, capping off a dominant weekend for the constructor.",
+   "key_facts": [
+    "Kimi Antonelli won the Qatar Grand Prix, marking his 10th victory of the season.",
+    "George Russell secured pole position and finished second after his car collected debris on the second lap.",
+    "The debris was left on track after Racing Bulls' Arvid Lindblad hit a marker board, creating a hazard that damaged Russell's floor aerodynamics.",
+    "Antonelli offered over the radio to swap positions and hand the win to Russell, but Mercedes turned down the request.",
+    "Mercedes achieved a 1-2 finish with Antonelli and Russell, while Max Verstappen finished fourth."
+   ],
+   "case_for": [
+    {
+     "point": "Antonelli demonstrated superior pace and racecraft to claim a decisive victory in dominant Mercedes machinery.",
+     "sources": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "point": "Antonelli showed sportsmanship by offering to return the position to his teammate to help with championship standings.",
+     "sources": [
+      1,
+      3
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "George Russell suffered another instance of severe bad luck when race debris destroyed his car's performance after starting from pole.",
+     "sources": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "point": "Russell criticized officials for not deploying a virtual safety car quickly enough to clear the hazardous track debris.",
+     "sources": [
+      3
+     ]
+    }
+   ],
+   "differ": "The sources generally agree on the core events of the race, though The Hindu places more specific numerical emphasis on the finishing gap and final standings, while BBC Sport and The Guardian focus more heavily on detailing the specific nature of Russell's mechanical damage and run of bad luck.",
+   "background": [
+    {
+     "title": "2026 Formula 1 World Championship",
+     "url": "https://en.wikipedia.org/w/index.php?search=2026+Formula+1+World+Championship"
+    },
+    {
+     "title": "Mercedes AMG Petronas F1 Team",
+     "url": "https://en.wikipedia.org/w/index.php?search=Mercedes+AMG+Petronas+F1+Team"
+    },
+    {
+     "title": "Lusail International Circuit",
+     "url": "https://en.wikipedia.org/w/index.php?search=Lusail+International+Circuit"
+    }
+   ],
+   "related": [
+    {
+     "id": "8afa343d",
+     "date": "2026-11-02",
+     "headline": "Kimi Antonelli secures Formula 1 world championship, becoming youngest champion in history"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes",
+     "url": "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck"
+    },
+    {
+     "name": "The Hindu",
+     "title": "Kimi Antonelli wins Qatar Grand Prix after offering it to teammate George Russell",
+     "url": "https://www.thehindu.com/sport/motorsport/kimi-antonelli-wins-qatar-grand-prix-after-offering-it-to-teammate-george-russell/article71758862.ece"
+    }
+   ]
+  },
+  {
+   "id": "1171873e",
+   "category": "Entertainment",
+   "headline": "Mike Love, Co-Founder of The Beach Boys, Dies at 85",
+   "summary": "Mike Love, co-founder, singer, and lyricist of the influential American band The Beach Boys, has died at the age of 85. According to a statement confirmed by his publicist, Love passed away on Saturday evening surrounded by his family, though no specific cause of death was provided.\n\nFormed in California in 1961 alongside his cousins—including Brian, Dennis, and Carl Wilson—and a friend, The Beach Boys became one of America's biggest musical acts, selling more than 100 million records globally. Love co-wrote lyrics for many of the group's classic hits, including \"California Girls,\" \"Good Vibrations,\" and \"I Get Around,\" and remained the only constant touring member of the band through its various iterations over the decades.\n\nThroughout his career, Love's legacy was marked by both significant musical achievements and prominent internal disputes. While supporters celebrated him as an American cultural icon and essential ingredient in the band's success, he also faced criticism and friction with bandmates over creative directions, such as his reported opposition to the 1966 album Pet Sounds, and engaged in legal battles regarding songwriting credits and touring rights. Despite these fractures, Love later reunited with surviving original members for a 2012 tour and album.",
+   "key_facts": [
+    "Mike Love co-founded The Beach Boys in California in 1961 at age 85 (at his passing).",
+    "He co-wrote lyrics for major hits including \"California Girls,\" \"Good Vibrations,\" and \"I Get Around.\"",
+    "The Beach Boys have sold more than 100 million records globally.",
+    "Love was the only constant member of the band through its decades of touring.",
+    "He reunited with Brian Wilson and Al Jardine in 2012 for a tour and a new album."
+   ],
+   "case_for": [
+    {
+     "point": "Celebrated as an American cultural icon whose singular talent and upbeat, doo-wop-flavored vocals contributed immensely to the band's massive global success.",
+     "sources": [
+      1,
+      3
+     ]
+    },
+    {
+     "point": "Remained the steady, constant presence and touring mainstay of The Beach Boys for decades.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Faced criticism and friction with bandmates over creative directions, including reportedly disliking the acclaimed 1966 album Pet Sounds.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Involved in various legal disputes and fractures with founding members over songwriting credits and the rights to tour under the band's name.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "The sources are thin regarding detailed biographical texts, but vary in emphasis: BBC News provides a standard obituary detailing his life, career milestones, and legal disputes, while The New York Times focuses heavily on his role and public perception as the band's \"villain\" or antagonist.",
+   "background": [
+    {
+     "title": "The Beach Boys",
+     "url": "https://en.wikipedia.org/w/index.php?search=The+Beach+Boys"
+    },
+    {
+     "title": "Brian Wilson",
+     "url": "https://en.wikipedia.org/w/index.php?search=Brian+Wilson"
+    },
+    {
+     "title": "Pet Sounds",
+     "url": "https://en.wikipedia.org/w/index.php?search=Pet+Sounds"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "The Beach Boys co-founder Mike Love dies aged 85",
+     "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The New York Times",
+     "title": "Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’",
+     "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html"
+    },
+    {
+     "name": "The New York Times",
+     "title": "Mike Love’s 6 Essential Beach Boys Songs",
+     "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html"
+    }
+   ]
+  },
+  {
+   "id": "04e4635e",
+   "category": "Entertainment",
+   "headline": "Sam Heughan Cast in 'The Lord of the Rings: The Hunt for Gollum'",
+   "summary": "Actor Sam Heughan has joined the cast of the upcoming Warner Bros. film \"The Lord of the Rings: The Hunt for Gollum,\" directed by Andy Serkis. Warner Bros. announced the casting on social media, revealing that Heughan will portray Berric, described as one of the last woodmen of Mirkwood. The announcement noted that production on the film wrapped four days prior to the reveal.\n\nHeughan joins an ensemble cast that includes Andy Serkis reprising his role as Gollum, Ian McKellen returning as Gandalf the Grey, and Elijah Wood returning as Frodo Baggins. Other cast members include Kate Winslet, Jamie Dornan as Strider, Leo Woodall, Lee Pace returning as Thranduil, and Anya Taylor-Joy. The film expands on Peter Jackson's previous film trilogies, following Strider's efforts to locate Gollum between the events of \"The Hobbit\" and \"The Fellowship of the Ring.\"\n\nThe project is scheduled for a theatrical release on December 17, 2027, distributed by Warner Bros. Heughan is widely known for starring as Jamie Fraser in the television series \"Outlander\" for over a decade, as well as roles in films such as \"The Spy Who Dumped Me\" and \"Love Again.\"",
+   "key_facts": [
+    "Sam Heughan has joined the cast of 'The Lord of the Rings: The Hunt for Gollum.'",
+    "Heughan will play Berric, one of the last woodmen of Mirkwood.",
+    "The film is directed by Andy Serkis and wrapped production four days before the announcement.",
+    "The cast also includes returning actors Ian McKellen and Elijah Wood alongside Jamie Dornan, Kate Winslet, and Anya Taylor-Joy.",
+    "The movie is scheduled for theatrical release on December 17, 2027."
+   ],
+   "case_for": [
+    {
+     "point": "The film features a notable and stacked ensemble cast combining returning franchise veterans and new additions like Sam Heughan.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The project expands upon Peter Jackson's established 'Lord of the Rings' and 'The Hobbit' film trilogies.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Details regarding the plot and certain character arcs remain under wraps, leaving aspects of the production unclear.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "The Lord of the Rings (film series)",
+     "url": "https://en.wikipedia.org/w/index.php?search=The+Lord+of+the+Rings+%28film+series%29"
+    },
+    {
+     "title": "Outlander (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?search=Outlander+%28TV+series%29"
+    },
+    {
+     "title": "Andy Serkis",
+     "url": "https://en.wikipedia.org/w/index.php?search=Andy+Serkis"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "Variety",
+     "title": "‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’",
+     "url": "https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719/"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "category": "Politics",
+   "headline": "Foul weather causes widespread flight delays across the US",
+   "blurb": "Foul weather caused flight delays across the US on one of the busiest travel days of the year, with millions of passengers expected at airports.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Flights delayed across US on one of busiest travel days of the year",
+     "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Politics",
+   "headline": "Spaniards vote in contentious election amid potential far-right gains",
+   "blurb": "Spaniards are voting in a contentious election where left-wing Prime Minister Pedro Sánchez is fighting for political survival against potential far-right gains.",
+   "sources": [
+    {
+     "name": "NPR",
+     "title": "Spaniards vote in contentious election that could see far-right gains",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+    }
+   ]
+  },
+  {
+   "category": "Politics",
+   "headline": "Chris Van Hollen challenges Chuck Schumer for Senate majority leader",
+   "blurb": "Maryland Democrat Chris Van Hollen announced he has secured more than 15 votes ahead of the Senate leader election.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+    }
+   ]
+  },
+  {
+   "category": "Politics",
+   "headline": "UK households face energy bill increases as price cap rises",
+   "blurb": "Millions of people in Great Britain face rising costs as energy bill tariffs are set to increase by 26% in January.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Chancellor to write to households advising them to fix energy bill tariffs",
+     "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "Indian Stock Indices Rally Led by IT and Banking Stocks",
+   "blurb": "Sensex and Nifty rallied significantly, driven by positive global sentiment and sustained foreign investor inflows into IT and banking stocks.",
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "title": "Sensex today | Stock Market Live: Sensex rallies 1,300 pts, Nifty up 1.4% led by IT stocks, Banks",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-november-2026/article71757997.ece"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "Black Friday Tech Sales Rise Despite Consumer Budget Pressures",
+   "blurb": "Black Friday shoppers spent heavily on technology, pushing sales up 5.8 percent despite tight budgets.",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+     "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "BAT Sells Remaining Stake in ITC Hotels via Block Trade",
+   "blurb": "BAT has sold its remaining 6.28 percent stake in ITC Hotels through a block trade, prompting a surge in share prices.",
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "title": "BAT sells remaining 6.28% stake in ITC Hotels via block trade for ₹2,340 crore",
+     "url": "https://www.thehindubusinessline.com/companies/bat-sells-remaining-628-stake-in-itc-hotels-via-block-trade-for-2340-crore/article71760528.ece"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "Intuitive Surgical to Establish Manufacturing Facility Near Chennai",
+   "blurb": "US-based Intuitive Surgical is set to establish a facility near Chennai with an investment of 820 crore rupees.",
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "title": "US-based Intuitive Surgical to set up facility near Chennai with ₹820 crore investment",
+     "url": "https://www.thehindubusinessline.com/companies/us-based-medical-technology-company-intuitive-to-set-up-a-facility-near-chennai-with-an-investment-of-820-crore/article71760138.ece"
+    }
+   ]
+  },
+  {
+   "category": "Tech",
+   "headline": "SpaceX denies Starlink use by Iranian military against US",
+   "blurb": "",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+     "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    }
+   ]
+  },
+  {
+   "category": "Tech",
+   "headline": "India's Astrobase raises $75M for reusable rockets",
+   "blurb": "",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+     "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+    }
+   ]
+  },
+  {
+   "category": "Tech",
+   "headline": "Trump-backed crypto token falls significantly",
+   "blurb": "The WLFI crypto token backed by Donald Trump has dropped more than 90 percent from its all-time high.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "title": "Trump-backed crypto token takes another dive",
+     "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+    }
+   ]
+  },
+  {
+   "category": "Tech",
+   "headline": "Indian coding platform Rocket shuts down",
+   "blurb": "AI-backed coding startup Rocket is shutting down after running out of financial runway.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    }
+   ]
+  },
+  {
+   "category": "Tech",
+   "headline": "Senior minister warns of cyberattack risks following DWP hack",
+   "blurb": "A senior government minister warned of the risk of additional cyberattacks in the wake of the DWP hack fallout.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+     "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+    }
+   ]
+  },
+  {
+   "category": "Science",
+   "headline": "Artificial intelligence impacts mathematics and physics research",
+   "blurb": "Mathematicians are grappling to find meaning after a flurry of AI solutions, raising questions about whether physics is next.",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "A.I. Has Upended Math. Is Physics Next?",
+     "url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+     "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions"
+    }
+   ]
+  },
+  {
+   "category": "Science",
+   "headline": "Scientists debate the need for an official Moon time standard",
+   "blurb": "Space agencies and scientists are currently unable to agree on what an official time standard for the Moon should be.",
+   "sources": [
+    {
+     "name": "Nature",
+     "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
+     "url": "https://www.nature.com/articles/d41586-026-03889-0"
+    }
+   ]
+  },
+  {
+   "category": "Science",
+   "headline": "Artificial light threatens bat populations according to new study",
+   "blurb": "A new study reveals that artificial light increases gene activity and stress in bat populations.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "'Artificial light threatens bat populations'",
+     "url": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Science",
+   "headline": "Bottled water scare exposes India's struggle for safe drinking water",
+   "blurb": "India's biggest water brand has pushed back after regulators found issues in a water sample.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+     "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Health",
+   "headline": "Menopause hormone therapy prescriptions surge in the UK amid shortages",
+   "blurb": "Menopause hormone therapy prescriptions have surged by 141 percent, leading to patient struggles with medication shortages.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
+     "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages"
+    }
+   ]
+  },
+  {
+   "category": "Health",
+   "headline": "Family calls for earlier clinical trials following brain tumor death",
+   "blurb": "A Scottish family is calling for clinical trials to be made available sooner after their son died from a brain tumor.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Family calls for clinical trials 'sooner' after son's brain tumour death",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4gq9vxe21o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Environment",
+   "headline": "EPA Reports No Elevated Lead in Water After Iowa Detonation",
+   "blurb": "Early tests by the EPA showed no rise in lead levels in drinking water sources outside the site following an Iowa detonation, though key data is still pending.",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "EPA Sees No Elevated Lead in Water After Iowa Detonation, but Key Data Is Still to Come",
+     "url": "https://www.nytimes.com/2026/11/28/climate/iowa-blast-water-lead-levels.html"
+    }
+   ]
+  },
+  {
+   "category": "Environment",
+   "headline": "Margaret Atwood Joins Opposition to Canadian Island Tower Project",
+   "blurb": "Margaret Atwood joined the fight against a massive structure on Pelee Island that would transmit storm data and endanger migratory birds.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+     "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds"
+    }
+   ]
+  },
+  {
+   "category": "Environment",
+   "headline": "Farmers and Traditional Owners Form Alliance Against Northern Territory Datacentres",
+   "blurb": "Regional communities and traditional owners formed an alliance to prevent the Northern Territory from becoming a datacentre dumping ground.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb"
+    }
+   ]
+  },
+  {
+   "category": "Sports",
+   "headline": "Sindarov takes lead against Gukesh in World Chess Championship",
+   "blurb": "Challenger Sindarov secured a 3-2 lead in the world chess title match after punishing a late blunder by Gukesh.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Sindarov punishes late Gukesh blunder to draw first blood in world chess title match",
+     "url": "https://www.theguardian.com/sport/2026/nov/29/world-chess-championship-game-5-gukesh-sindarov-draw"
+    },
+    {
+     "name": "The Hindu",
+     "title": "Missed the rook endgame: Gukesh after first defeat in World Championship",
+     "url": "https://www.thehindu.com/sport/missed-the-rook-endgame-gukesh-after-first-defeat-in-world-championship/article71760303.ece"
+    },
+    {
+     "name": "The Hindu",
+     "title": "World Chess Championship: Gukesh says both players have played solid, accurate chess after fourth draw",
+     "url": "https://www.thehindu.com/sport/world-chess-championship-gukesh-vs-sindarov-comments-on-fourth-draw/article71757179.ece"
+    },
+    {
+     "name": "The Hindu",
+     "title": "World chess championship: Sindarov strikes first blow as Gukesh blunders",
+     "url": "https://www.thehindu.com/sport/sindarov-strikes-first-blow-as-gukesh-blunders/article71758682.ece"
+    }
+   ]
+  },
+  {
+   "category": "Sports",
+   "headline": "James Maddison leads Tottenham to victory against Sunderland",
+   "blurb": "James Maddison scored twice, including a direct goal from a corner, to help Tottenham defeat 10-man Sunderland.",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Sports",
+   "headline": "Police called to Manchester United training ground following fan protest",
+   "blurb": "Greater Manchester Police were called to Manchester United's Carrington training complex after fans staged a peaceful protest.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Police called to Manchester United’s training ground after fan protest",
+     "url": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest"
+    }
+   ]
+  },
+  {
+   "category": "Sports",
+   "headline": "Mikaela Shiffrin claims 100th World Cup slalom podium",
+   "blurb": "Mikaela Shiffrin became the first skier to reach 100 podium finishes in a single discipline after finishing on the slalom podium at Killington.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Shiffrin claims 100th World Cup slalom podium as Rast wins at Killington",
+     "url": "https://www.theguardian.com/sport/2026/nov/29/mikaela-shiffrin-100th-world-cup-slalom-podium-camille-rast-killington"
+    }
+   ]
+  },
+  {
+   "category": "Entertainment",
+   "headline": "Harry Styles Fan Injured After Balcony Fall at Concert",
+   "blurb": "An audience member attending a Harry Styles concert was injured after falling from a balcony while posing for a photograph.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Harry Styles fan injured after falling from balcony at concert",
+     "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Entertainment",
+   "headline": "Netflix Adapts Jane Austen's 'Pride and Prejudice'",
+   "blurb": "Jane Austen's classic second novel is receiving a new television adaptation on Netflix that stays faithful to the original text.",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "‘Pride and Prejudice’ Gets the Millennial Treatment",
+     "url": "https://www.nytimes.com/2026/11/30/arts/television/pride-prejudice-emma-corrin-jack-lowden-dolly-alderton.html"
+    },
+    {
+     "name": "The New York Times",
+     "title": "‘Pride and Prejudice’ and 6 More Shows to Watch on TV This Week",
+     "url": "https://www.nytimes.com/2026/11/30/arts/television/pride-and-prejudice-tv-this-week.html"
+    }
+   ]
+  },
+  {
+   "category": "Entertainment",
+   "headline": "Aimee Lou Wood and Leslie Bibb Reunite for London Revival",
+   "blurb": "White Lotus stars Aimee Lou Wood and Leslie Bibb are reuniting for a West End revival of Four Dogs and a Bone alongside Jonny Lee Miller.",
+   "sources": [
+    {
+     "name": "Variety",
+     "title": "‘White Lotus’ Stars Aimee Lou Wood and Leslie Bibb Reunite for ‘Four Dogs and a Bone’ London Revival, Jonny Lee Miller Also Joins Cast (EXCLUSIVE)",
+     "url": "https://variety.com/2026/theater/global/aimee-lou-wood-leslie-bibb-jonny-lee-miller-four-dogs-a-bone-1236959047/"
+    }
+   ]
+  },
+  {
+   "category": "Entertainment",
+   "headline": "Huw Edwards Documentary Questioned by Media Editor",
+   "blurb": "The BBC's media editor has questioned the public interest surrounding a new television documentary about Huw Edwards.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
