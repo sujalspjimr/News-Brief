@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "07:50 IST",
+ "stories": [
+  {
+   "id": "4146a864",
+   "category": "Business",
+   "headline": "Nvidia CEO Jensen Huang Questioned by US Senators Over Chip Smuggling and Personal Ties",
+   "summary": "According to reports from BBC News, The Guardian, and The Hindu BusinessLine, Nvidia Chief Executive Jensen Huang faced a contentious three-hour hearing before the United States Senate, where lawmakers questioned him regarding alleged chip smuggling into China, his relationship with a suspected Chinese intelligence asset, and the circumstances surrounding his reinstatement as CEO.\n\nDuring the hearing, Huang acknowledged that he believes computers containing Nvidia artificial intelligence chips have been smuggled into China, though he argued this diversion occurred through customers rather than directly from Nvidia. Huang defended his past conduct, stating that internal company inquiries found no evidence that Singapore-based customer Megaspeed had illegally transferred chips to China. However, he noted that after Megaspeed personnel discouraged Nvidia staff from examining boxes during a 2025 site visit in Malaysia, Nvidia placed the company on a \"no-ship list.\"\n\nLawmakers sharply challenged Huang's testimony and past public remarks. Senator Elizabeth Warren alleged that Huang had lied to Congress under oath regarding whether Nvidia had verified every GPU deployment to Megaspeed, suggesting his statements could warrant a referral to the Department of Justice. Senator Catherine Cortez Masto expressed concern that Huang continued an extramarital relationship with Alice Huang—a Megaspeed executive suspected by US officials of ties to Chinese intelligence—months after Megaspeed had been blacklisted. Huang maintained he did not share sensitive company information, was unaware of any espionage links, and complied with legal advice regarding federal clearance disclosures.\n\nAdditionally, The Hindu BusinessLine reported that Huang denied allegations that President Donald Trump intervened to secure his reinstatement as Nvidia CEO in exchange for a $25 million donation for a White House ballroom.",
+   "key_facts": [
+    "Jensen Huang testified that he believes computers containing Nvidia AI chips have been smuggled into China by customers.",
+    "Nvidia placed South East Asian customer Megaspeed on a 'no-ship list' in June 2025 after representatives hindered an inspection of equipment boxes during a site visit in Malaysia.",
+    "Senator Elizabeth Warren stated that Huang 'demonstrably lied to Congress' regarding prior public statements about tracking chip deployments, raising the prospect of a criminal referral.",
+    "Huang acknowledged an extramarital relationship with Alice Huang, who US officials suspect of ties to Chinese intelligence, but denied sharing sensitive information or knowing she was a spy.",
+    "Huang denied that President Donald Trump's support for his CEO reinstatement was linked to a $25 million White House ballroom donation."
+   ],
+   "case_for": [
+    {
+     "point": "Huang asserted that Nvidia found no evidence Megaspeed diverted chips, acted promptly to blacklist the customer once inspectors were obstructed, and maintained that smuggling activities stemmed from third-party customers rather than company misconduct.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Huang insisted his statements under oath and past remarks to media were truthful, denying that he shared sensitive information with Alice Huang or knew of any ties she had to foreign intelligence.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Huang stated that he did not violate security clearance rules because his legal counsel advised that disclosing his relationship with Alice Huang on government forms was not required.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Lawmakers accused Huang of endangering national security and failing to stop advanced AI chips from reaching China despite US export restrictions.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Senator Elizabeth Warren argued that Huang demonstrably lied under oath regarding his claims of counting and tracking every chip sold to Megaspeed, suggesting potential felony perjury.",
+     "sources": [
+      2
+     ]
+    },
+    {
+     "point": "Senators questioned Huang's credibility and judgment for maintaining a relationship with an alleged intelligence asset well after Megaspeed was placed on Nvidia's internal restricted list.",
+     "sources": [
+      1,
+      3
+     ]
+    }
+   ],
+   "differ": "BBC News and The Guardian focused heavily on the security implications of chip smuggling to China and allegations of perjury, while The Hindu BusinessLine highlighted questions regarding a purported $25 million White House ballroom donation tied to Trump's intervention in Huang's reinstatement.",
+   "background": [
+    {
+     "title": "United States export restrictions on AI chips to China",
+     "url": "https://en.wikipedia.org/w/index.php?search=United+States+export+restrictions+on+AI+chips+to+China"
+    },
+    {
+     "title": "Nvidia",
+     "url": "https://en.wikipedia.org/w/index.php?search=Nvidia"
+    },
+    {
+     "title": "Senate Banking Committee",
+     "url": "https://en.wikipedia.org/w/index.php?search=Senate+Banking+Committee"
+    }
+   ],
+   "related": [
+    {
+     "id": "122b2669",
+     "date": "2026-12-01",
+     "headline": "Nvidia CEO Jensen Huang testifies before US Congress"
+    },
+    {
+     "id": "21139c4a",
+     "date": "2026-12-03",
+     "headline": "Nvidia CEO Jensen Huang Questioned by US Congress Regarding China Ties and Security"
+    },
+    {
+     "id": "2b57f7b5",
+     "date": "2026-11-30",
+     "headline": "Nvidia CEO Jensen Huang Scheduled to Face US Lawmakers Over Security and China Concerns"
+    },
+    {
+     "id": "0b9db8be",
+     "date": "2026-11-30",
+     "headline": "Nvidia CEO Jensen Huang Testifies Before Congress Amid National Security and Misconduct Inquiries"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+    },
+    {
+     "name": "The New York Times",
+     "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+     "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html"
+    },
+    {
+     "name": "The Hindu BusinessLine",
+     "title": "Nvidia CEO Jensen Huang faces intense Senate questioning over Trump, $25 million donation and Alice Huang",
+     "url": "https://www.thehindubusinessline.com/news/world/nvidia-ceo-jensen-huang-faces-intense-senate-questioning-over-trump-25-million-donation-and-alice-huang/article71775636.ece"
+    }
+   ]
+  },
+  {
+   "id": "d7c618e1",
+   "category": "Business",
+   "headline": "Tech Giants and Security Agencies Urge Shift to Advanced Encryption Following AI Discoveries",
+   "summary": "A coalition of leading technology companies—including OpenAI, Anthropic, Microsoft, Google, Apple, Amazon, Cloudflare, and Oracle—has issued a joint call urging organizations to rapidly upgrade their cybersecurity systems to post-quantum cryptography. The statement aligns with a warning from the US National Security Agency (NSA) indicating that recent, undisclosed discoveries by frontier artificial intelligence laboratories could pose a significant threat to standard encryption algorithms used to secure communications, financial transfers, and critical infrastructure.\n\nWhile the NSA and UK cybersecurity authorities stated that the findings do not represent an \"immediate and widespread threat\" to current encryption, officials warned that adversaries are already harvesting encrypted data in anticipation of future decryption capabilities. The warnings follow an announcement by Anthropic that it had cracked an advanced form of encryption and postponed a model release for safety reviews, though the company stated the achievement had no practical implications. Experts suggest AI advances could enable attacks on encryption through classical computing much sooner than previously anticipated with quantum computers.\n\nFollowing the advisories, cryptocurrency markets experienced sharp declines due to concerns over digital assets' reliance on cryptography. Bitcoin dropped by nearly 14% to an intraday low of $51,085—its lowest level in more than two years—triggering roughly $1.86 billion in liquidated trading positions before partially rebounding. Other major tokens, including Ether, Solana, and Dogecoin, also recorded losses as total crypto market capitalization dropped by approximately $200 billion over 24 hours.",
+   "key_facts": [
+    "Eight major tech firms, including Microsoft, Google, Apple, and OpenAI, called for an urgent transition to post-quantum cryptography.",
+    "The US NSA issued an advisory warning that undisclosed AI research findings pose a significant threat to sensitive encryption systems, though not an immediate or widespread one.",
+    "Anthropic delayed launching an AI model after cracking an advanced form of encryption, though it noted the discovery lacked practical implications.",
+    "Bitcoin fell nearly 14% to $51,085, its lowest price in more than two years, prompting $1.86 billion in trader liquidations.",
+    "UK officials, including Prime Minister Andy Burnham, advised organizations to modernize systems and keep devices updated while discouraging public alarm."
+   ],
+   "case_for": [
+    {
+     "point": "Urgent modernization is necessary because adversaries are actively collecting encrypted data to decrypt later once AI or quantum capabilities emerge.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "AI advances may allow decryption algorithms to be cracked via standard non-quantum computing, making legacy encryption obsolete faster than planned.",
+     "sources": [
+      1,
+      3
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Both the NSA and UK authorities emphasize that there is no imminent or widespread risk to existing encryption, advising the public and organizations against panic.",
+     "sources": [
+      1,
+      3
+     ]
+    },
+    {
+     "point": "Cryptocurrency analysts and Anthropic note that no practical attack on the cryptography securing Bitcoin has been demonstrated, arguing market sell-offs are an overreaction to unproven threats.",
+     "sources": [
+      2
+     ]
+    }
+   ],
+   "differ": "BBC News highlights the UK government's political response and cybersecurity advice from Prime Minister Andy Burnham, while The Guardian and The New York Times place significant focus on the cryptocurrency sell-off and the drop in Bitcoin's price.",
+   "background": [
+    {
+     "title": "Post-quantum cryptography",
+     "url": "https://en.wikipedia.org/w/index.php?search=Post-quantum+cryptography"
+    },
+    {
+     "title": "National Security Agency",
+     "url": "https://en.wikipedia.org/w/index.php?search=National+Security+Agency"
+    },
+    {
+     "title": "Cryptocurrency",
+     "url": "https://en.wikipedia.org/w/index.php?search=Cryptocurrency"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Tech companies issue urgent call for advanced security over AI threat",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings"
+    },
+    {
+     "name": "The Guardian",
+     "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    },
+    {
+     "name": "The New York Times",
+     "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+     "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "category": "Business",
+   "headline": "Great Britain electricity grid operator boss resigns",
+   "blurb": "The chief executive of Great Britain's electricity grid operator has resigned amid concerns over power blackouts as the government backed fresh leadership.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+     "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Boss of Great Britain’s grid operator quits amid concern over power blackouts",
+     "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "EU accuses Meta of failing to protect users from scam ads",
+   "blurb": "The European Commission has accused Meta of failing to shield Facebook and Instagram users from fraudulent advertisements.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "Trump administration proposes first definition for ultraprocessed foods",
+   "blurb": "The Trump administration has proposed the first uniform federal definition for ultraprocessed foods alongside new rules for school lunches.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+     "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "Petrol prices record largest monthly fall in November",
+   "blurb": "Petrol prices dropped 16p in November, marking the largest monthly decline on record.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "YouTube signs $415 million multiyear deal to broadcast Oscars",
+   "blurb": "YouTube has agreed to pay $415 million under a multiyear contract to air the Oscars.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+     "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "Global billionaire count hits record high",
+   "blurb": "A new report shows that the number of billionaires around the world has reached an all-time record high.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Number of billionaires hits record high, report says",
+     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
