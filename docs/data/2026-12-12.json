@@ -1,0 +1,1481 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "21:23 IST",
+ "stories": [
+  {
+   "id": "f23891e6",
+   "category": "Business",
+   "headline": "Major Companies and Travel Hubs Impacted by Wave of Cyber-Attacks and Data Breaches",
+   "summary": "A wave of recent cyber-attacks and security incidents has compromised the personal data of customers and staff at numerous major companies worldwide. Airlines including Ryanair, Jet2, and Wizz Air reported breaches affecting hundreds of thousands of passengers, with incidents tied both to third-party payment platforms like Apexx and direct targeting of user accounts. The disruptions have extended across various sectors, impacting hospitality providers like Premier Inn, online marketplaces such as Gumtree, retail investment platforms like Hargreaves Lansdown, food manufacturer Nestlé, and health services including Boots Online Doctor.\n\nThe widespread incidents also affected international transport hubs and postal services, such as Singapore's Changi Airport, Australia Post, and Woolworths in Australia. In the UK, several organizations faced scrutiny following recent security events, adding to a troubled period that includes previous disruptions at the Department for Work and Pensions and past airport hacks. While many companies stated that financial and payment details remained uncompromised, others confirmed that limited financial data or sensitive health and personal information had been accessed by unauthorized parties.\n\nSecurity experts and former officials have noted that artificial intelligence is contributing to a rise in the frequency and nature of these attacks. Organizations affected by the breaches have urged customers to remain vigilant against potential phishing attempts, update their passwords, and monitor their accounts as investigations and containment efforts continue across multiple jurisdictions.",
+   "key_facts": [
+    "Ryanair reported a data breach at third-party payment platform Apexx affecting approximately 500,000 passengers.",
+    "Jet2 stated that 75,000 customers had limited personal data impacted, with 23 having payment details accessed.",
+    "Singapore's Changi Airport experienced a hack resulting in the theft of personal data for about 1.7 million passengers.",
+    "Wizz Air, Gumtree, Premier Inn, Nestlé, and Boots Online Doctor also reported security incidents or data breaches.",
+    "Experts have warned that artificial intelligence is playing a role in making cyber-attacks more numerous."
+   ],
+   "case_for": [
+    {
+     "point": "Companies acted quickly to secure affected systems, contain security incidents, and notify impacted customers.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Many firms confirmed that vital financial information, such as credit card details and passwords, remained uncompromised in a majority of the reported breaches.",
+     "sources": [
+      1,
+      2
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The sheer volume of concurrent cyber-attacks exposes significant vulnerabilities in third-party vendor platforms and corporate cybersecurity defenses.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Breaches involving sensitive personal, booking, and health information leave millions of customers at elevated risk of phishing, fraud, and privacy violations.",
+     "sources": [
+      1,
+      2
+     ]
+    }
+   ],
+   "differ": "The Guardian emphasizes broader systemic warnings regarding AI-enabled attacks and mentions additional high-profile leaks involving government immigration systems and health data at Boots Online Doctor, whereas BBC News focuses more heavily on the specifics of the airline, retail, and regional corporate disruptions.",
+   "background": [
+    {
+     "title": "Cybersecurity",
+     "url": "https://en.wikipedia.org/w/index.php?search=Cybersecurity"
+    },
+    {
+     "title": "Data breach",
+     "url": "https://en.wikipedia.org/w/index.php?search=Data+breach"
+    },
+    {
+     "title": "Artificial intelligence in cybersecurity",
+     "url": "https://en.wikipedia.org/w/index.php?search=Artificial+intelligence+in+cybersecurity"
+    }
+   ],
+   "related": [
+    {
+     "id": "8fca166a",
+     "date": "2026-11-28",
+     "headline": "Hackers Reportedly Breach US Air Force Cloud Platform While UK Pension Services Face Cyber Incident Disruption"
+    },
+    {
+     "id": "df1af907",
+     "date": "2026-11-21",
+     "headline": "Secret Nationwide Operation Secures UK Refrigeration Units Against Cyber-Attacks"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+    }
+   ]
+  },
+  {
+   "id": "421c3566",
+   "category": "Business",
+   "headline": "Nvidia CEO Jensen Huang Faces Bipartisan Congressional Scrutiny Over Security and China Chip Sales",
+   "summary": "Nvidia CEO Jensen Huang testified before US lawmakers, including a closed-door appearance before the House Intelligence Committee, facing intense questioning from both Democratic and Republican members regarding national security, his past extramarital affair, and illegal chip smuggling into China. Huang apologized for his poor judgment concerning security and for leaving his personal devices unmonitored around Alice Huang, a tech executive suspected by US officials of working as a Chinese spy, though China and Alice Huang have denied the espionage allegations.\n\nDuring the hearings, lawmakers expressed deep dissatisfaction and concern over Huang's testimony, particularly regarding his vague recollection of possessing a high-level civilian security clearance and how advanced Nvidia artificial intelligence chips allegedly made their way illegally into China. Republican and Democratic representatives alike stated that the hearing raised more questions than answers, prompting promises of further congressional inquiries and additional testimony from Nvidia executives and government officials, such as US Commerce Secretary Howard Lutnick.\n\nIn response to the mounting pressure, Huang outlined plans for Nvidia to overhaul its business model for overseas markets. Under the proposed changes, Nvidia would retain ownership of the AI systems it supplies abroad for their entire useful life and monitor their deployment to prevent diversion and better protect US national security. Meanwhile, the ongoing controversy has weighed on Nvidia's market performance, with the company's share price dipping amid the ongoing regulatory and political turmoil.",
+   "key_facts": [
+    "Nvidia CEO Jensen Huang testified before US lawmakers, including an appearance before the House Intelligence Committee.",
+    "Huang apologized for his affair with Alice Huang, a former executive suspected by US officials of being a Chinese intelligence asset.",
+    "Lawmakers questioned Huang regarding his recollection of holding a high-level security clearance and the illegal smuggling of Nvidia chips into China.",
+    "Huang announced plans for Nvidia to retain ownership of AI systems sold overseas and monitor their usage to prevent chip diversion.",
+    "Both Democratic and Republican members of Congress expressed dissatisfaction with the testimony and announced plans for further investigations."
+   ],
+   "case_for": [
+    {
+     "point": "Huang has taken direct accountability by apologizing for his security lapses and vowing to overhaul how Nvidia supplies AI systems internationally.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Nvidia plans to retain ownership of its exported AI systems for their entire useful life to maintain visibility and prevent unauthorized chip diversion.",
+     "sources": [
+      2
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Lawmakers from both political parties expressed deep concern and dissatisfaction, arguing the testimony raised more questions than answers regarding possible negligence or criminal activity.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Concerns remain over whether Huang's security clearance handling and unsupervised personal devices compromised sensitive national security information or aided illegal chip shipments to China.",
+     "sources": [
+      1,
+      3
+     ]
+    }
+   ],
+   "differ": "The sources generally align on the core events, though BBC News places more emphasis on Huang's uncertain security clearance status and the sharp rebukes from individual lawmakers, while The Guardian focuses more broadly on the geopolitical implications for the US-China AI race and upcoming Senate testimony involving Commerce Secretary Howard Lutnick.",
+   "background": [
+    {
+     "title": "Export controls on artificial intelligence chips",
+     "url": "https://en.wikipedia.org/w/index.php?search=Export+controls+on+artificial+intelligence+chips"
+    },
+    {
+     "title": "Security clearance process in the United States",
+     "url": "https://en.wikipedia.org/w/index.php?search=Security+clearance+process+in+the+United+States"
+    },
+    {
+     "title": "US-China technology rivalry",
+     "url": "https://en.wikipedia.org/w/index.php?search=US-China+technology+rivalry"
+    }
+   ],
+   "related": [
+    {
+     "id": "2b57f7b5",
+     "date": "2026-11-30",
+     "headline": "Nvidia CEO Jensen Huang Scheduled to Face US Lawmakers Over Security and China Concerns"
+    },
+    {
+     "id": "0b9db8be",
+     "date": "2026-11-30",
+     "headline": "Nvidia CEO Jensen Huang Testifies Before Congress Amid National Security and Misconduct Inquiries"
+    },
+    {
+     "id": "122b2669",
+     "date": "2026-12-01",
+     "headline": "Nvidia CEO Jensen Huang testifies before US Congress"
+    },
+    {
+     "id": "21139c4a",
+     "date": "2026-12-03",
+     "headline": "Nvidia CEO Jensen Huang Questioned by US Congress Regarding China Ties and Security"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+     "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
+    }
+   ]
+  },
+  {
+   "id": "26626168",
+   "category": "Business",
+   "headline": "UK Economy Stalls in October Amid Mixed Sector Performance and Global Pressures",
+   "summary": "Official figures from the Office for National Statistics show that the UK economy saw zero growth in October, coming in weaker than analysts' expectations of 0.1% growth and following a 0.2% expansion in September. The stagnation was driven by a decline in the dominant services sector, which offset increases in the production and construction sectors.\n\nDespite the flat performance in October, the broader picture remains relatively steady. In the three months to October, the economy grew by 0.6% compared with the previous three months, prompting ONS director of economic statistics Liz McKeown to describe the economy as growing \"robustly\" despite an easing pace. Economists noted that artificial intelligence and related computer programming and consultancy services have provided a significant boost to overall growth this year.\n\nReactions to the data varied among economists and officials. Chancellor John Healey stated that the figures highlight ongoing global uncertainties and pressures on families and businesses, while also emphasizing the economy's resilience. Some analysts, such as Sanjay Raja of Deutsche Bank, viewed October's figures as a temporary breather rather than a sign of a stalling economy, pointing to momentum heading into the new year. Conversely, other experts like KPMG's Yael Selfin warned that the lack of growth suggests the economy is losing momentum as households face rising inflation, higher energy bills, and pressure from expiring fixed-rate mortgages.",
+   "key_facts": [
+    "The UK economy experienced zero growth in October, following a 0.2% expansion in September.",
+    "October's performance was weaker than analysts' expectations, which had centered on 0.1% growth.",
+    "In the three months leading up to October, the economy grew by 0.6% compared to the previous three-month period.",
+    "Growth in production and construction in October was offset by a decline in the dominant services sector.",
+    "Artificial intelligence-related services significantly contributed to economic growth, outpacing the rest of the services sector."
+   ],
+   "case_for": [
+    {
+     "point": "The economy grew by a robust 0.6% in the three months to October, showing resilience despite global shocks and uncertainties.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Sectors tied to artificial intelligence have performed exceptionally well, providing a strong structural boost to overall economic output.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Recent economic surveys and an upgraded 2027 growth prediction by the OECD suggest the economy retains underlying momentum heading into the new year.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Zero growth in October indicates that the economy may be losing momentum as household finances come under increasing pressure.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Rising inflation above 4%, impending higher energy bills, and people coming off cheaper fixed-rate mortgages threaten to weigh down household spending and future growth.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Office for National Statistics",
+     "url": "https://en.wikipedia.org/w/index.php?search=Office+for+National+Statistics"
+    },
+    {
+     "title": "Artificial intelligence in the UK economy",
+     "url": "https://en.wikipedia.org/w/index.php?search=Artificial+intelligence+in+the+UK+economy"
+    },
+    {
+     "title": "Inflation and monetary policy in the UK",
+     "url": "https://en.wikipedia.org/w/index.php?search=Inflation+and+monetary+policy+in+the+UK"
+    }
+   ],
+   "related": [
+    {
+     "id": "a117609b",
+     "date": "2026-12-11",
+     "headline": "UK Economy Stalls in October Amid Consumer Pressures and Global Uncertainties"
+    },
+    {
+     "id": "5c33423c",
+     "date": "2026-11-12",
+     "headline": "UK Economy Grows at Fastest Pace in Over Two Years"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "UK economy stalls in October but overall growth robust",
+     "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "12e13bde",
+   "category": "Tech",
+   "headline": "LiveWire Files for Chapter 11 Bankruptcy and Plans Asset Sale",
+   "summary": "Electric motorcycle company LiveWire, a spin-off of Harley-Davidson, has filed for Chapter 11 bankruptcy. The filing follows a statement made by the company in October indicating substantial doubt about its ability to continue operations due to recurring operating losses and negative cash flows. Following the formation of a restructuring committee, the company announced plans to sell substantially all of its assets.\n\nAs part of the bankruptcy proceedings, Harley-Davidson has entered into an agreement to purchase some of LiveWire's assets, including intellectual property and inventory, through a $25 million credit bid and $2.5 million in cash. Additionally, Harley-Davidson is committing $10 million to support warranty, recall, and repair services for previously sold motorcycles. LiveWire has scheduled an auction for January 28th, 2027, should it receive competing bids for its assets.\n\nDespite the bankruptcy filing, the company's STACYC electric balance bike business and its subsidiaries plan to continue taking and shipping orders, as well as supporting dealers and riders throughout the Chapter 11 process.",
+   "key_facts": [
+    "LiveWire filed for Chapter 11 bankruptcy following recurring operating losses and negative cash flows.",
+    "The company plans to sell substantially all of its assets.",
+    "Harley-Davidson has an agreement to buy certain assets, including intellectual property and inventory, via a $25 million credit bid and $2.5 million in cash.",
+    "Harley-Davidson is committing $10 million to provide warranty, recall, and repair services for previously sold motorcycles.",
+    "An auction for LiveWire's assets is planned for January 28th, 2027, if competing bids are received.",
+    "STACYC will continue taking and shipping orders and supporting dealers and riders during the process."
+   ],
+   "case_for": [
+    {
+     "point": "The restructuring process and asset sale provide a structured path to address financial difficulties and potentially find a buyer through an auction.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Harley-Davidson's commitment of $10 million helps ensure that warranty, recall, and repair services remain available for customers who previously purchased LiveWire motorcycles.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Operations for STACYC will continue as normal during the Chapter 11 process, maintaining order fulfillment and dealer support.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The company faced severe financial distress, highlighted by substantial doubt regarding its ability to continue operations, recurring operating losses, and negative cash flows.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The filing has resulted in LiveWire pursuing the sale of substantially all of its assets rather than continuing independent operations.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Chapter 11 bankruptcy",
+     "url": "https://en.wikipedia.org/w/index.php?search=Chapter+11+bankruptcy"
+    },
+    {
+     "title": "Harley-Davidson",
+     "url": "https://en.wikipedia.org/w/index.php?search=Harley-Davidson"
+    },
+    {
+     "title": "LiveWire (electric motorcycle company)",
+     "url": "https://en.wikipedia.org/w/index.php?search=LiveWire+%28electric+motorcycle+company%29"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Verge",
+     "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+     "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
+    }
+   ]
+  },
+  {
+   "id": "8ce0b791",
+   "category": "Tech",
+   "headline": "Discord begins early-access rollout of new Rust-based client",
+   "summary": "Discord has started a gradual early-access rollout of its new Rust-based client, codenamed Discord Phoenix, for Nitro subscribers. The new client is intended to eventually replace the existing Electron-based application as a free update for all users across desktop and mobile platforms, though no general availability dates have been announced yet. According to the company, the transition aims to deliver faster startup times, reduced RAM and CPU usage, and better parity across different operating systems.\n\nDuring the initial testing phase, participating Nitro members can switch between the old and new clients without affecting their settings or messages. While Nitro Basic subscribers are excluded from the current test group, Discord plans to include a small percentage of non-Nitro users through standard A/B testing.\n\nDiscord's adoption of Rust builds on a history of utilizing the language for various backend services, video capture, and game software development. A previous engineering blog post from 2020 highlighted the company's willingness to adopt cutting-edge technologies to achieve performance advantages, despite potential early technical difficulties.",
+   "key_facts": [
+    "Discord is rolling out a new Rust-based client called Discord Phoenix to Nitro subscribers.",
+    "The new client is slated to eventually replace the existing Electron-based application for all users.",
+    "Discord promises improvements including faster startup, reduced RAM and CPU usage, and better operating system parity.",
+    "Test users are able to switch back and forth between the old and new clients without losing settings or messages.",
+    "Discord previously utilized Rust for backend services, video capture, and other components beginning around 2020."
+   ],
+   "case_for": [
+    {
+     "point": "The new Rust-based client offers performance benefits such as faster startup times and reduced RAM and CPU usage.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The update improves feature parity across different operating systems on both desktop and mobile.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The early-access rollout is currently restricted to certain Nitro subscribers, excluding Nitro Basic members and most non-Nitro users.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Embracing cutting-edge technology like Rust can introduce inherent difficulties and instability during initial phases.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Discord",
+     "url": "https://en.wikipedia.org/w/index.php?search=Discord"
+    },
+    {
+     "title": "Rust (programming language)",
+     "url": "https://en.wikipedia.org/w/index.php?search=Rust+%28programming+language%29"
+    },
+    {
+     "title": "Electron (software framework)",
+     "url": "https://en.wikipedia.org/w/index.php?search=Electron+%28software+framework%29"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "title": "Discord is ditching Electron for a new Rust-based client",
+     "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+    }
+   ]
+  },
+  {
+   "id": "1dc12f0e",
+   "category": "Tech",
+   "headline": "SpaceX Data Center Faces Scrutiny Over Air Pollution and Noise",
+   "summary": "Recent studies and local complaints have brought heightened scrutiny to SpaceX's Colossus data center operations, located near the border of Tennessee and Mississippi. According to a study published in the Proceedings of the National Academy of Sciences by researchers from MIT and Carbon Mapper, the facility's power fleet of natural gas turbines has produced significant air pollution plumes detectable from space. The satellites tracked nitrogen oxide emissions stretching across state lines into residential areas and schools. Critics and researchers point out that these emissions far exceed standard levels, and previous regulatory battles have focused on whether the gas turbines were improperly classified to bypass certain environmental rules.\n\nIn addition to air quality concerns, residents nearby have raised ongoing complaints about constant noise coming from the power plant. To address this, SpaceX is constructing a 64-foot, six-story wall around the Southaven, Mississippi power plant site to help reduce noise levels, a move confirmed by the city's mayor. Previous local statements indicated that noise was initially described as temporary, but residents have continued to experience disturbances, leading to a lawsuit against the company. SpaceX has utilized local noise ordinance provisions and reportedly offered to buy out some neighboring homeowners as relations and concerns over the facility's impacts persist.\n\nThe situation highlights broader tensions surrounding the rapid national expansion of artificial intelligence infrastructure and the strain it places on local environments and electrical grids. While researchers note that some turbines are being fitted with pollution-reducing technology, questions remain regarding the long-term environmental oversight and health impacts of unmetered, privately operated facilities.",
+   "key_facts": [
+    "A study published in the Proceedings of the National Academy of Sciences utilized satellite data to track nitrogen oxide emissions from gas turbines powering an AI data center in the Memphis area.",
+    "Researchers found that nitrogen oxide emissions around the Colossus 2 data center averaged 870 kilograms per hour, significantly higher than expected levels for controlled turbines.",
+    "SpaceX is building a 64-foot wall around the Southaven, Mississippi power plant feeding the data center to address long-standing neighbor complaints about noise.",
+    "Residents near the facility have filed a lawsuit alleging constant noise pollution, and some homeowners report receiving buyout offers from SpaceX.",
+    "The facility's natural gas turbines previously sparked controversy over whether they circumvented Clean Air Act regulations by being classified as mobile sources."
+   ],
+   "case_for": [
+    {
+     "point": "SpaceX is taking physical steps to mitigate community concerns by building a 64-foot wall designed to significantly reduce noise levels for nearby residents.",
+     "sources": [
+      2
+     ]
+    },
+    {
+     "point": "Efforts are underway to update the facility's power fleet, with 14 of the 69 turbines having been fitted with selective catalytic reduction systems capable of eliminating over 90% of nitrogen oxide emissions.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The facility's natural gas turbines generate large plumes of nitrogen oxides—pollutants contributing to smog and acid rain—that spread into residential communities across state lines.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Nearby residents have been subjected to continuous, chronic noise disturbances for over a year, prompting a lawsuit and concerns over potential health impacts.",
+     "sources": [
+      2
+     ]
+    },
+    {
+     "point": "The facility and its power sources have faced accusations of circumventing environmental regulations and utilizing classification loopholes to avoid stricter oversight.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "The Guardian focused primarily on the broader scientific study regarding satellite-detected air pollution and regulatory loopholes, whereas TechCrunch emphasized local noise complaints, community friction, and the construction of the 64-foot mitigation wall.",
+   "background": [
+    {
+     "title": "Clean Air Act",
+     "url": "https://en.wikipedia.org/w/index.php?search=Clean+Air+Act"
+    },
+    {
+     "title": "Nitrogen oxides",
+     "url": "https://en.wikipedia.org/w/index.php?search=Nitrogen+oxides"
+    },
+    {
+     "title": "Data center environmental impact",
+     "url": "https://en.wikipedia.org/w/index.php?search=Data+center+environmental+impact"
+    }
+   ],
+   "related": [
+    {
+     "id": "6f18631f",
+     "date": "2026-11-02",
+     "headline": "Lawsuit Over xAI Data Center Pollution Proceeds as AI Infrastructure Faces Growing Scrutiny"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
+    },
+    {
+     "name": "TechCrunch",
+     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+     "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    }
+   ]
+  },
+  {
+   "id": "38e0e9bd",
+   "category": "Science",
+   "headline": "US Lawmakers Block White House Science Overhaul",
+   "summary": "US lawmakers have passed a spending bill that halts a controversial White House science overhaul proposed in May by the Office of Management and Budget (OMB). The administration's sweeping changes would have placed political appointees in charge of research grants, de-emphasized traditional peer review, and placed severe limits on certain international scientific collaborations. President Donald Trump is expected to sign the continuing resolution, which maintains federal funding levels through March 19.\n\nThe legislative action provides a temporary reprieve for the scientific community, which had strongly opposed the OMB's proposal. Researchers voiced concerns that political interference would undermine scientific integrity and objectivity. The OMB argued that the proposed changes were intended to improve transparency, accountability, and oversight regarding the expenditure of federal funds.\n\nThe continuing resolution passed Congress with bipartisan support. By the time the funding measure expires in March, Democratic lawmakers, who strongly objected to the OMB plan and organized against it alongside researchers, will hold large majorities in Congress and will address the final budget for fiscal year 2027.",
+   "key_facts": [
+    "The White House Office of Management and Budget (OMB) proposed sweeping changes to federal research grants and collaborations in May.",
+    "A newly passed spending bill halts the White House plan until March 19.",
+    "The OMB's proposal would have put political appointees in charge of research grants and de-emphasized peer review.",
+    "President Donald Trump is expected to sign the bipartisan continuing resolution.",
+    "Researchers and the public submitted more than 100,000 comments, with the vast majority opposing the OMB proposal."
+   ],
+   "case_for": [
+    {
+     "point": "Supporters of the legislative block argue that scientific decisions and grant funding should be determined by experts through peer review rather than by political appointees.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The passing of the continuing resolution provides relief to scientists who feared the changes would harm American leadership in science and freedom of research.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The White House Office of Management and Budget argued that the proposed overhaul was necessary to improve transparency, accountability, and oversight of federal funds.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "White House Office of Management and Budget",
+     "url": "https://en.wikipedia.org/w/index.php?search=White+House+Office+of+Management+and+Budget"
+    },
+    {
+     "title": "Peer review",
+     "url": "https://en.wikipedia.org/w/index.php?search=Peer+review"
+    },
+    {
+     "title": "Continuing resolution",
+     "url": "https://en.wikipedia.org/w/index.php?search=Continuing+resolution"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "Nature",
+     "title": "US lawmakers block controversial White House science overhaul",
+     "url": "https://www.nature.com/articles/d41586-026-04068-x"
+    }
+   ]
+  },
+  {
+   "id": "2f8a9546",
+   "category": "Science",
+   "headline": "Research Indicates NIH Delayed Grant Funding for Projects Using Disfavored Terms",
+   "summary": "According to new research, federal payments from the National Institutes of Health were significantly more likely to be delayed if a grant application contained specific disfavored terms. The study highlights how the presence of certain vocabulary could impact the speed and processing of federal research funding.\n\nThe findings raise questions about the criteria used in administrative reviews of scientific grants and whether vocabulary restrictions or preferences have influenced the allocation or timing of public research support.",
+   "key_facts": [
+    "Federal payments from the NIH were more likely to be held up if they contained disfavored terms.",
+    "The findings are based on new research regarding grant funding processes."
+   ],
+   "case_for": [
+    {
+     "point": "The research brings transparency to administrative review processes and how specific terminology influences federal grant pacing.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Slowing grant funding based on disfavored words could inappropriately penalize or impede scientific research on certain topics.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "National Institutes of Health",
+     "url": "https://en.wikipedia.org/w/index.php?search=National+Institutes+of+Health"
+    },
+    {
+     "title": "Research grant",
+     "url": "https://en.wikipedia.org/w/index.php?search=Research+grant"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "N.I.H. Slowed Grant Funding While Hunting for Words Like ‘Gender’",
+     "url": "https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html"
+    }
+   ]
+  },
+  {
+   "id": "384371c6",
+   "category": "Health",
+   "headline": "CDC Updates Measles Death Tally to Match State Reports Following New Definition",
+   "summary": "The Centers for Disease Control and Prevention has updated its national measles death tally to 17, matching the figures previously reported by state health departments. The change follows the adoption of a formal national definition for measles-associated deaths by the Council of State and Territorial Epidemiologists (CSTE), resolving a discrepancy caused by the CDC's earlier reliance on death certificate data.\n\nThe previous policy had led to criticism from experts who argued the agency was undercounting the true toll of the outbreak, which currently involves more than 7,800 confirmed cases. Following a vote and recommendation by the CSTE to accept state death counts and publish them publicly, the CDC aligned its figures.\n\nCDC Director Dr. Erica Schwartz stated that she had requested the formal definition to establish a common, transparent standard across all states and jurisdictions and to dispel debate surrounding the outbreak's toll.",
+   "key_facts": [
+    "The CDC updated its measles death toll to 17, matching figures reported by state health departments.",
+    "The agency previously reported 13 deaths earlier on the same day.",
+    "The update follows the establishment of a formal national definition for measles-associated deaths by the Council of State and Territorial Epidemiologists (CSTE).",
+    "The ongoing measles epidemic involves more than 7,800 confirmed cases.",
+    "CDC Director Dr. Erica Schwartz stated the new definition was sought to create a transparent standard and dispel doubt over the death toll."
+   ],
+   "case_for": [
+    {
+     "point": "Adopting the CSTE definition resolves discrepancies and aligns federal data with state health departments.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Establishing a common and transparent standard helps dispel doubt and debate regarding the outbreak's toll.",
+     "sources": [
+      2
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The CDC's previous reliance on death certificate data resulted in an undercounted death toll that was criticized by experts.",
+     "sources": [
+      1,
+      2
+     ]
+    }
+   ],
+   "differ": "The New York Times briefly noted that the update ended a \"feud\" with states, while STAT provided more detailed context about the CSTE vote and quotes from CDC Director Dr. Erica Schwartz.",
+   "background": [
+    {
+     "title": "Centers for Disease Control and Prevention",
+     "url": "https://en.wikipedia.org/w/index.php?search=Centers+for+Disease+Control+and+Prevention"
+    },
+    {
+     "title": "Measles",
+     "url": "https://en.wikipedia.org/w/index.php?search=Measles"
+    },
+    {
+     "title": "Council of State and Territorial Epidemiologists",
+     "url": "https://en.wikipedia.org/w/index.php?search=Council+of+State+and+Territorial+Epidemiologists"
+    }
+   ],
+   "related": [
+    {
+     "id": "84f6dd70",
+     "date": "2026-12-06",
+     "headline": "Indiana Reports First Measles-Related Death Amid Ongoing Outbreak"
+    },
+    {
+     "id": "826ed237",
+     "date": "2026-11-03",
+     "headline": "New York Reports First Measles Death in 30 Years"
+    },
+    {
+     "id": "44e94ea9",
+     "date": "2026-12-03",
+     "headline": "Pennsylvania Reports Rise in Measles Cases Amid National Outbreak"
+    },
+    {
+     "id": "e025e4b7",
+     "date": "2026-10-26",
+     "headline": "U.S. Measles Cases More Than Double Amid Spreading Outbreak"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "C.D.C. Updates Measles Death Tally to 17, Ending Feud With States",
+     "url": "https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html"
+    },
+    {
+     "name": "STAT",
+     "title": "CDC measles death tally now matches what’s been reported by states",
+     "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "fe24c9bc",
+   "category": "Health",
+   "headline": "NHS Scraps Outdated 'No Water' Advice for Surgery Patients",
+   "summary": "The NHS has announced the removal of the automatic \"no water before surgery\" rule for millions of patients in England. Previously, patients were advised to stop all fluid intake two hours before an operation due to concerns about stomach contents entering the lungs during anaesthesia. However, current evidence indicates that small sips of water are safe, allowing most patients to drink water right up until their procedure.\n\nThe updated guidelines also encourage certain patients undergoing planned operations to \"carb-load\" with nutritional drinks before surgery, and offer options such as ice lollies to maintain hydration and nutrition. Hospitals are being urged to support early recovery by helping patients eat, drink, and walk as soon as possible after surgery.\n\nAccording to NHS guidelines, staying well-hydrated and moving sooner aids recovery by improving blood flow, assisting digestion, and reducing the risks of post-operative complications like blood clots and chest problems. Early data from some hospitals implementing these changes, such as the East Suffolk and North Essex NHS Foundation Trust, showed reduced average hospital stays for routine hip and knee replacement patients. Prof Ramani Moonesinghe noted that these simple changes help patients bounce back faster and free up hospital beds.",
+   "key_facts": [
+    "The NHS is removing the automatic \"no water before surgery\" rule for millions of patients in England.",
+    "Patients will generally be allowed to sip water right up until their surgery, replacing the previous two-hour fluid cessation rule.",
+    "Evidence shows that small sips of water before surgery are safe and do not carry the previously feared risks.",
+    "Hospitals are encouraged to create dedicated recovery spaces called \"retreat rooms\" for meals and mobility activities.",
+    "Early hospital trials showed reduced post-operative hospital stays for routine hip and knee replacement patients."
+   ],
+   "case_for": [
+    {
+     "point": "Evidence shows that small sips of water before surgery are safe, improving patient comfort without increasing anaesthesia risks.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Staying well-hydrated and moving sooner after an operation aids recovery, helps prevent complications like blood clots, and gets patients home sooner.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "Quicker patient recovery and shorter hospital stays help free up hospital beds for other patients.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Previous guidelines enforced an extra-cautious approach due to the historical risk of stomach contents entering the lungs during anaesthesia.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "NHS",
+     "url": "https://en.wikipedia.org/w/index.php?search=NHS"
+    },
+    {
+     "title": "Enhanced recovery after surgery",
+     "url": "https://en.wikipedia.org/w/index.php?search=Enhanced+recovery+after+surgery"
+    },
+    {
+     "title": "General anaesthesia",
+     "url": "https://en.wikipedia.org/w/index.php?search=General+anaesthesia"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "183d67ab",
+   "category": "Environment",
+   "headline": "New Permitting Law Streamlines Approvals for Infrastructure Projects",
+   "summary": "President Trump has signed a new law that streamlines federal approvals for infrastructure projects. The legislation is designed to facilitate projects that energy companies have long sought, specifically leading to the development of more power lines and pipelines.\n\nThe law alters the regulatory landscape for energy and infrastructure development by reducing federal hurdles. Supporters view these changes as essential for energy production and delivery, while critics and potential opponents often raise concerns regarding environmental oversight and review processes for such large-scale projects.\n\nBecause the available source material is very thin, specific details regarding the legislative vote counts, exact timelines, or comprehensive environmental provisions are not provided in the report.",
+   "key_facts": [
+    "President Trump signed a new law streamlining federal approvals for infrastructure projects.",
+    "The law was long sought by energy companies.",
+    "The legislation is expected to lead to the construction of more power lines and pipelines."
+   ],
+   "case_for": [
+    {
+     "point": "Streamlines federal approvals, making it easier for energy companies to build necessary infrastructure like power lines and pipelines.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Streamlined permitting processes can raise concerns among environmental advocates regarding the reduction of regulatory oversight for pipelines and power lines.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Environmental Policy Act",
+     "url": "https://en.wikipedia.org/w/index.php?search=Environmental+Policy+Act"
+    },
+    {
+     "title": "Energy infrastructure",
+     "url": "https://en.wikipedia.org/w/index.php?search=Energy+infrastructure"
+    }
+   ],
+   "related": [
+    {
+     "id": "45e15b78",
+     "date": "2026-12-03",
+     "headline": "US House Passes Sweeping Federal Permitting and Environmental Law Reforms"
+    },
+    {
+     "id": "d42cb52d",
+     "date": "2026-11-11",
+     "headline": "Senate Advances Bipartisan Energy and Infrastructure Permitting Bill"
+    }
+   ],
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+     "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html"
+    }
+   ]
+  },
+  {
+   "id": "89e7926f",
+   "category": "Environment",
+   "headline": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
+   "summary": "Carnival, the cruise ship company, has agreed to pay a $10.1 million financial settlement following wastewater violations.\n\nAccording to reports, the company committed thousands of offenses over the course of the past decade. The violations specifically involved wastewater management by the popular cruise line.\n\nSources are currently thin regarding additional details of the agreement, the specific jurisdictions involved, or the precise nature of the environmental impact, as reporting is limited.",
+   "key_facts": [
+    "Carnival agreed to pay $10.1 million for wastewater violations.",
+    "The violations occurred over the past decade.",
+    "The offenses numbered in the thousands."
+   ],
+   "case_for": [
+    {
+     "point": "The company reached an agreement to resolve the wastewater violations by paying $10.1 million.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The cruise ship company committed thousands of offenses involving wastewater over a decade.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "Carnival Corporation & plc",
+     "url": "https://en.wikipedia.org/w/index.php?search=Carnival+Corporation+%26+plc"
+    },
+    {
+     "title": "Water pollution",
+     "url": "https://en.wikipedia.org/w/index.php?search=Water+pollution"
+    },
+    {
+     "title": "Environmental law",
+     "url": "https://en.wikipedia.org/w/index.php?search=Environmental+law"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
+     "url": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html"
+    }
+   ]
+  },
+  {
+   "id": "726b29a0",
+   "category": "Sports",
+   "headline": "Anthony Joshua Defeats Tyson Fury by Majority Decision in Cardiff Heavyweight Bout",
+   "summary": "Anthony Joshua secured a majority decision victory over Tyson Fury at Cardiff's Principality Stadium, capturing a three-time heavyweight world champion title at the end of a long-awaited domestic grudge match. Two judges scored the bout 116-112 in favor of Joshua, reflecting a clear and deserved win for his tactical discipline throughout the 12 rounds.\n\nDespite a crowd of 74,075 and years of anticipation surrounding the matchup between the British heavyweights, the contest failed to meet expectations. The bout was marked by extensive grappling and a subdued performance from Fury, prompting referee Howard Foster to tell the fighters the match was boring. Spectators responded with boos as the fight progressed, with some fans even heading for the exits before the final round concluded.\n\nIn the aftermath of the fight, an emotional Joshua paid tribute to friends lost in a car crash and stated that he is not ready to retire, while also suggesting that Fury should continue his career. Fury did not attend the post-fight news conference, and questions remain regarding his future in the sport following a contest that many viewed as the end of an era for British heavyweight boxing.",
+   "key_facts": [
+    "Anthony Joshua defeated Tyson Fury by majority decision at Cardiff's Principality Stadium.",
+    "Judges Steve Gray and Jon Latham scored the fight 116-112 in favor of Joshua.",
+    "The bout drew an attendance of 74,075 spectators.",
+    "The fight was criticized for a lack of action, leading to boos from the crowd and comments from the referee.",
+    "With the win, Joshua became a three-time heavyweight world champion."
+   ],
+   "case_for": [
+    {
+     "point": "Joshua demonstrated strong tactical discipline and executed his game plan effectively against a difficult rival.",
+     "sources": [
+      1,
+      4
+     ]
+    },
+    {
+     "point": "Supporters and figures like Lennox Lewis note that Tyson Fury remains a major force and the 'bogeyman' of the division, with a legacy that does not need to be defined by a single loss.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The long-awaited superfight disappointed fans and ended in an anticlimactic manner with heavy jeering and spectators leaving early due to a lack of action and excessive grappling.",
+     "sources": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "point": "Tyson Fury appeared listless and lacked the physical tools and tactical resourcefulness seen in his previous bouts.",
+     "sources": [
+      1,
+      4
+     ]
+    }
+   ],
+   "differ": "The sources generally agree on the outcome and the underwhelming nature of the bout, though some provide more details regarding Joshua's emotional post-fight reflections and the specific judge scorecards.",
+   "background": [
+    {
+     "title": "Anthony Joshua",
+     "url": "https://en.wikipedia.org/w/index.php?search=Anthony+Joshua"
+    },
+    {
+     "title": "Tyson Fury",
+     "url": "https://en.wikipedia.org/w/index.php?search=Tyson+Fury"
+    },
+    {
+     "title": "Heavyweight boxing",
+     "url": "https://en.wikipedia.org/w/index.php?search=Heavyweight+boxing"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC Sport",
+     "title": "'That hurts a lot' - emotional Joshua reflects on beating Fury",
+     "url": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC Sport",
+     "title": "Joshua beats Fury as Cardiff superfight disappoints fans",
+     "url": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Anthony Joshua beats Tyson Fury on points as heavyweight grudge match falls flat",
+     "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-beats-tyson-fury-on-points-as-heavyweight-grudge-match-falls-flat"
+    }
+   ]
+  },
+  {
+   "id": "40bc3cfb",
+   "category": "Sports",
+   "headline": "USWNT Drawn Against Sweden, Republic of Ireland, and Philippines for 2027 Women's World Cup Group Stage",
+   "summary": "The draw for the 2027 Women's World Cup took place on Friday at Rio de Janeiro's Museum of Modern Art, marking the 195-day countdown to the tournament opener between Brazil and New Zealand. The United States women's national team (USWNT) was placed in Group H, where they will face Sweden, the Republic of Ireland, and the Philippines. The tournament is scheduled to begin on June 24 in Brazil, with the USWNT's second group-stage match slated for the Fourth of July.\n\nThe matchup against Sweden renews a frequent rivalry, as the two teams have played each other in each of the last seven Women's World Cups. Sweden notably eliminated the USWNT from the 2023 tournament in the round of 16 on penalties, marking the Americans' earliest-ever exit. Meanwhile, the USWNT has previously played Ireland four times since 2023, winning all of those matches, while having never faced the Philippines at the senior level in any official or friendly competition.\n\nDespite recent struggles and a drop to fourth in FIFA's world rankings following a semi-final defeat to Jamaica in the Concacaf W Championship, the USWNT remains favored to advance out of Group H. Under head coach Emma Hayes, who led the team to Olympic gold in 2024, the four-time World Cup champions are looking to rebound from a calendar year that saw four defeats—their most since 2000—while managing injuries and searching for a consistent starting lineup.",
+   "key_facts": [
+    "The 2027 Women's World Cup draw was held on Friday at Rio de Janeiro's Museum of Modern Art.",
+    "The USWNT was drawn into Group H alongside Sweden, the Republic of Ireland, and the Philippines.",
+    "The tournament opens on June 24 with a match between Brazil and New Zealand at the Maracanã.",
+    "The USWNT and Sweden have faced each other in each of the last seven Women's World Cups.",
+    "The USWNT dropped to fourth in FIFA's world rankings following a recent semi-final loss to Jamaica."
+   ],
+   "case_for": [
+    {
+     "point": "The USWNT holds a strong historical pedigree in the tournament, having won four World Cups and secured an Olympic gold medal in 2024 under head coach Emma Hayes.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The Americans have a favorable historical record against group opponent Ireland, having won all four of their recent meetings since 2023.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Sweden presents a significant psychological and competitive hurdle after eliminating the USWNT in the round of 16 during the 2023 World Cup.",
+     "sources": [
+      1
+     ]
+    },
+    {
+     "point": "The USWNT enters the tournament appearing more vulnerable than in past years, having suffered four defeats in 2025 and dealing with injuries and midfield struggles.",
+     "sources": [
+      1
+     ]
+    }
+   ],
+   "differ": "",
+   "background": [
+    {
+     "title": "FIFA Women's World Cup",
+     "url": "https://en.wikipedia.org/w/index.php?search=FIFA+Women%27s+World+Cup"
+    },
+    {
+     "title": "USWNT",
+     "url": "https://en.wikipedia.org/w/index.php?search=USWNT"
+    },
+    {
+     "title": "FIFA World Rankings",
+     "url": "https://en.wikipedia.org/w/index.php?search=FIFA+World+Rankings"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Women’s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland and Philippines in group stage",
+     "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-uswnt"
+    }
+   ]
+  },
+  {
+   "id": "641998dc",
+   "category": "Entertainment",
+   "headline": "Grand Theft Auto VI dominates the 2026 Game Awards with eight category wins",
+   "summary": "Grand Theft Auto VI was the central focus of the 2026 Game Awards in Los Angeles, securing eight awards during the ceremony, including the game of the year title. According to reports, the blockbuster title dominated categories such as best narrative, best audio design, and best score and music, while actress Manni L Perez won best performance for her portrayal of protagonist Lucia. Fellow nominees in the top categories, including Resident Evil Requiem and Control Resonant, went home empty-handed.\n\nThe ceremony also featured moments of political speech and controversy. During the event, Jake Strasser of developer House House used an acceptance speech for the games for impact award—won by the co-operative multiplayer game Big Walk—to call for a “free Palestine” and urge a boycott of Xbox over Microsoft's links to the Israeli military. Microsoft subsequently issued a statement noting it respects creators' views, takes human rights seriously, and has discontinued certain cloud and AI services to the Israeli Ministry of Defence following an internal investigation. Big Walk itself had previously faced criticism over undisclosed generative AI use.\n\nAlongside GTA VI's record-breaking night, various other titles and studios were recognized during the three-hour broadcast, which also included trailers for upcoming releases and a surprise appearance by Lady Gaga regarding The Witcher 4. Other winners included Nintendo's Pokopia, Fuse Games' Star Wars: Galactic Racer, and independent titles such as Mina the Hollower and Orbitals. GTA VI now looks ahead to the Bafta games awards in April 2027, where it holds 12 nominations.",
+   "key_facts": [
+    "Grand Theft Auto VI won eight awards at the 2026 Game Awards, including game of the year.",
+    "Manni L Perez won best performance for portraying protagonist Lucia in GTA VI.",
+    "House House co-founder Jake Strasser called for a 'free Palestine' and urged an Xbox boycott during his acceptance speech for Big Walk.",
+    "Microsoft stated it respects free expression and discontinued certain cloud and AI services to the Israeli Ministry of Defence following an investigation.",
+    "The event featured various other winners, announcements, and a surprise appearance by Lady Gaga."
+   ],
+   "case_for": [
+    {
+     "point": "Supporters and developers praised GTA VI's record-breaking success and the human effort behind its massive production and artistic achievements.",
+     "sources": []
+    },
+    {
+     "point": "Proponents of political expression in gaming supported the platform being used to raise awareness for human rights issues, such as the speech given by Big Walk's developer.",
+     "sources": []
+    }
+   ],
+   "case_against": [
+    {
+     "point": "Critics and observers scrutinized Microsoft over its technology links to the Israeli military, prompting a public defense and clarification from the corporation.",
+     "sources": []
+    },
+    {
+     "point": "Big Walk's developer faced independent criticism prior to the ceremony for admitting to the previously undisclosed use of generative AI in the game's code.",
+     "sources": []
+    }
+   ],
+   "differ": "The Guardian reported that GTA VI became the most decorated game in the event's history with 10 total awards (including two previous wins for most anticipated game) and noted the ceremony was live-streamed to roughly 1.7 million viewers, details which were not mentioned in the BBC report.",
+   "background": [
+    {
+     "title": "The Game Awards",
+     "url": "https://en.wikipedia.org/w/index.php?search=The+Game+Awards"
+    },
+    {
+     "title": "Grand Theft Auto VI",
+     "url": "https://en.wikipedia.org/w/index.php?search=Grand+Theft+Auto+VI"
+    },
+    {
+     "title": "Microsoft military contracts controversy",
+     "url": "https://en.wikipedia.org/w/index.php?search=Microsoft+military+contracts+controversy"
+    }
+   ],
+   "related": [
+    {
+     "id": "cc7a0ffa",
+     "date": "2026-12-11",
+     "headline": "Grand Theft Auto VI Dominates the 2026 Game Awards"
+    }
+   ],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+     "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
+     "url": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins"
+    }
+   ]
+  },
+  {
+   "id": "1e1d217c",
+   "category": "Entertainment",
+   "headline": "Gotye files copyright infringement lawsuit against Doechii over 'Anxiety' sample",
+   "summary": "Musician Gotye has filed a copyright infringement lawsuit in Los Angeles against rapper Doechii and several record labels, seeking at least $10m. The legal action centers on Doechii's hit song \"Anxiety,\" which heavily samples Gotye's 2011 or 2012 chart-topping track \"Somebody That I Used To Know.\" According to the lawsuit, the sample was never properly licensed, negotiations between representatives failed to reach a finalized agreement, and Gotye has not received any financial compensation from the track's millions of streams.\n\nWhile neither side disputes that the sample was used, their accounts of the clearance process differ regarding approval. Doechii previously credited Gotye as a songwriter and publicly thanked him at the 2026 Grammy Awards—where she won Best Music Video for the track—for allowing her to sample the song and supporting her record. A clearance agent had also stated in 2025 that consent had been obtained from all necessary parties.\n\nHowever, Gotye's legal team states that negotiations broke down after initial discussions stalled. The lawsuit alleges that a clearance agent approached Gotye's label just two days before the official March 2025 release, and that negotiations over royalty splits—ranging from an initial request of 80% to an even-split counteroffer—never concluded. Despite the lack of a finalized agreement, the defendants proceeded to release the track, prompting the current lawsuit against Doechii, Capitol Records, UMG Recordings, Universal Music Group, and Top Dawg Entertainment.",
+   "key_facts": [
+    "Gotye sued Doechii and several record labels for copyright infringement, seeking at least $10m.",
+    "The dispute involves Doechii's hit song \"Anxiety,\" which heavily samples Gotye's track \"Somebody That I Used To Know.\"",
+    "Doechii publicly thanked Gotye at the Grammys for clearing the sample and credited him as a songwriter.",
+    "Gotye's lawsuit claims that negotiations over financial terms were never finalized and no license agreement was in place when the song was released in March 2025.",
+    "The lawsuit names Doechii, Capitol Records, UMG Recordings, Universal Music Group, and Top Dawg Entertainment as defendants."
+   ],
+   "case_for": [
+    {
+     "point": "Doechii publicly acknowledged Gotye's contribution by crediting him as a songwriter and thanking him at the Grammy Awards for supporting the record.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "A veteran clearance agent stated at the time of the song's official release that consent had been obtained from all necessary parties.",
+     "sources": [
+      2
+     ]
+    }
+   ],
+   "case_against": [
+    {
+     "point": "The lawsuit alleges that the sampled song was never properly licensed and that the defendants released \"Anxiety\" without a finalized agreement.",
+     "sources": [
+      1,
+      2
+     ]
+    },
+    {
+     "point": "Gotye's representatives argue that despite the track generating millions of dollars largely due to the fame of the original song, Gotye has not received a single dollar.",
+     "sources": [
+      1,
+      2
+     ]
+    }
+   ],
+   "differ": "The Guardian provides significantly more detail on the private behind-the-scenes negotiations, including specific initial royalty demands and counteroffers, while the BBC focuses more broadly on the lawsuit's general claims and streaming milestones.",
+   "background": [
+    {
+     "title": "Copyright infringement",
+     "url": "https://en.wikipedia.org/w/index.php?search=Copyright+infringement"
+    },
+    {
+     "title": "Sample clearance",
+     "url": "https://en.wikipedia.org/w/index.php?search=Sample+clearance"
+    },
+    {
+     "title": "Music royalties",
+     "url": "https://en.wikipedia.org/w/index.php?search=Music+royalties"
+    }
+   ],
+   "related": [],
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
+     "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "category": "Business",
+   "headline": "Global oil prices fall on hopes of easing Middle East tensions",
+   "blurb": "Benchmark oil prices dropped to their lowest level since August amid hopes for an easing of hostilities involving the US and Iran.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "Oyo parent PRISM launches IPO with strong early backing",
+   "blurb": "The initial public offering for PRISM, the parent company of Oyo, attracted significant bids and investments on its first day.",
+   "sources": [
+    {
+     "name": "The Economic Times",
+     "title": "Oyo parent PRISM’s IPO attracts bids worth over Rs 800 crore on Day 1; employee portion subscribed 3.06 times",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-parent-prisms-ipo-attracts-bids-worth-over-rs-800-crore-on-day-1-employee-portion-subscribed-3-06-times/articleshow/136673179.cms"
+    },
+    {
+     "name": "The Economic Times",
+     "title": "Marriott invests Rs 50 crore in Oyo parent PRISM’s IPO: Sources",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/marriott-invests-rs-50-crore-in-oyo-parent-prisms-ipo-sources/articleshow/136678565.cms"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "US implements new restrictions on hemp-based THC products",
+   "blurb": "New federal restrictions on hemp-derived THC products took effect following a rush by shoppers to stock up.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+     "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes",
+   "blurb": "The FDA cleared Eli Lilly's Foundayo pill for Type 2 diabetes, expanding its approved uses beyond weight management.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+     "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+    }
+   ]
+  },
+  {
+   "category": "Business",
+   "headline": "Nissan announces $1.4 billion investment in US manufacturing",
+   "blurb": "Nissan is committing $1.4 billion to its plants in Tennessee and Mississippi to produce new hybrid SUVs and trucks.",
+   "sources": [
+    {
+     "name": "CNBC",
+     "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+     "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
+    }
+   ]
+  },
+  {
+   "category": "Tech",
+   "headline": "myQ revises terms of service after data and AI training backlash",
+   "blurb": "myQ revised its terms of service following backlash over seeking rights to use customer footage for AI training.",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+     "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/"
+    }
+   ]
+  },
+  {
+   "category": "Tech",
+   "headline": "WhatsApp launches local AI scam alert tool",
+   "blurb": "WhatsApp is rolling out a new scam alert feature that uses AI running locally on the device to detect potential scams.",
+   "sources": [
+    {
+     "name": "WIRED",
+     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+     "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+    }
+   ]
+  },
+  {
+   "category": "Tech",
+   "headline": "Google SynthID Detector adds C2PA content credentials",
+   "blurb": "Google's SynthID Detector can now spot C2PA content credentials to flag AI-generated content and media.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    }
+   ]
+  },
+  {
+   "category": "Science",
+   "headline": "Older Adults Heating Homes with Solid Fuel Face Accelerated Lung Decline",
+   "blurb": "Researchers report that older individuals heating their homes with solid fuel experience faster lung function decline.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
+     "url": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function"
+    }
+   ]
+  },
+  {
+   "category": "Science",
+   "headline": "Rare Cat-Sized Crocodile Discovered in North America",
+   "blurb": "Scientists discovered a rare cat-sized crocodile species that roamed North America 100 million years ago.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery"
+    }
+   ]
+  },
+  {
+   "category": "Science",
+   "headline": "Scientists Investigate Skeletons Unearthed at the Tower of London",
+   "blurb": "Scientists are working to solve the mystery of human remains spanning 600 years unearthed at the Tower of London.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+     "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+     "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Science",
+   "headline": "Rare Bats Receive £260,000 Home Renovation",
+   "blurb": "A stone building and old cottage are being renovated to create better habitats for rare bat species.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Rare bats get £260,000 home renovation to protect species",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "Rare bats get £260,000 home renovation to protect species",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Health",
+   "headline": "Department of Health reports supply disruptions to some HRT products",
+   "blurb": "The Department of Health acknowledged ongoing supply disruptions affecting certain hormone replacement therapy products.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "'Supply disruptions' to some HRT products",
+     "url": "https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC News",
+     "title": "'Supply disruptions' to some HRT products",
+     "url": "https://www.bbc.co.uk/news/articles/c6n83kn8mmkjo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Health",
+   "headline": "Healthcare groups raise serious concerns over flu preparations",
+   "blurb": "Two healthcare groups have written to the health minister regarding apparent serious concerns over preparations for the flu season.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Healthcare groups warn of 'serious concerns' over flu preparations",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2m231qepo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Health",
+   "headline": "NIH to study Ozempic as a potential long Covid treatment",
+   "blurb": "The NIH will investigate Novo Nordisk's GLP-1 drug semaglutide as a therapy to target inflammation in long Covid patients.",
+   "sources": [
+    {
+     "name": "STAT",
+     "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+     "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Environment",
+   "headline": "Top Executive of Utility Linked to Eaton Fire to Retire",
+   "blurb": "The top executive of the utility company linked to the Eaton Fire has announced plans to retire.",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
+     "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html"
+    }
+   ]
+  },
+  {
+   "category": "Environment",
+   "headline": "Ancient Lake Reappears in Death Valley After Record Rainfall",
+   "blurb": "A historical deluge in Death Valley has restored Lake Manly and transformed the salt flats.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+     "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
+    }
+   ]
+  },
+  {
+   "category": "Environment",
+   "headline": "Wildlife Officials Attempt to Capture Escaped Tiger in India",
+   "blurb": "Wildlife officials in India hit an escaped tiger with a tranquilizer dart, though it managed to evade capture.",
+   "sources": [
+    {
+     "name": "Mongabay",
+     "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+     "url": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/"
+    }
+   ]
+  },
+  {
+   "category": "Sports",
+   "headline": "Chelsea defeats London City in WSL",
+   "blurb": "Chelsea thrashed London City 5-1 to extend their lead at the top of the Women's Super League table.",
+   "sources": [
+    {
+     "name": "BBC Sport",
+     "title": "Chelsea's five-star statement win against London City",
+     "url": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC Sport",
+     "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+     "url": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "title": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
+     "url": "https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report"
+    }
+   ]
+  },
+  {
+   "category": "Sports",
+   "headline": "Javokhir Sindarov crowned world chess champion",
+   "blurb": "Javokhir Sindarov won the world chess championship title.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen Graham",
+     "url": "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match"
+    },
+    {
+     "name": "The Hindu",
+     "title": "It’s Sindarov time to dominate the world of chess",
+     "url": "https://www.thehindu.com/sport/sindarov-appreciation-piece-chess-world-championship-gukesh/article71808339.ece"
+    }
+   ]
+  },
+  {
+   "category": "Sports",
+   "headline": "Boston Celtics win NBA Cup against Spurs",
+   "blurb": "The Boston Celtics defeated the San Antonio Spurs 94-84 to win the NBA Cup despite a 30-point game from Victor Wembanyama.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Wembanyama denied in latest trophy bid as Celtics top Spurs for NBA Cup",
+     "url": "https://www.theguardian.com/sport/2026/dec/12/celtics-spurs-nba-cup-final-victor-wembanyama-jayson-tatum"
+    }
+   ]
+  },
+  {
+   "category": "Sports",
+   "headline": "Netflix wins 2030 and 2034 World Cups broadcast rights",
+   "blurb": "Netflix secured the exclusive US broadcast rights for the 2030 and 2034 World Cups in a multi-billion dollar deal.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "title": "Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups",
+     "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups"
+    }
+   ]
+  },
+  {
+   "category": "Entertainment",
+   "headline": "New Guggenheim Abu Dhabi Museum Opens",
+   "blurb": "The new Guggenheim Abu Dhabi museum of modern and contemporary art has opened in the United Arab Emirates.",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "title": "New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates",
+     "url": "https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html"
+    }
+   ]
+  },
+  {
+   "category": "Entertainment",
+   "headline": "Unpublished John le Carré novel discovered",
+   "blurb": "An unpublished John le Carré Smiley novel titled The End of the Line was uncovered at the University of Oxford's Bodleian Libraries.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Unpublished John le Carré Smiley novel discovered",
+     "url": "https://www.bbc.co.uk/news/articles/cm93r2v42xd6o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Entertainment",
+   "headline": "Clash over Beast Games filming in Rome's Colosseum",
+   "blurb": "YouTuber MrBeast's latest game show will have participants compete in the ancient Roman amphitheatre in Rome.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Clash over Beast Games filming new series in Rome's Colosseum",
+     "url": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "category": "Entertainment",
+   "headline": "Take That to be honoured by Brits",
+   "blurb": "Take That announced they are excited to receive a special Brits honour in the city where it all started for the group.",
+   "sources": [
+    {
+     "name": "BBC News",
+     "title": "Take That to be honoured by Brits 'in the city where it all started'",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnywzrgd7o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
